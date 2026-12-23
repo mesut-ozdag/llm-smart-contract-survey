@@ -1,0 +1,16 @@
+﻿field,agree,percent,kappa,weighted_kappa
+evidence,73/81,90%,0.86,0.95
+evidence: E0 or any,76/81,94%,0.88,
+incidents,74/81,91%,0.82,
+contamination,62/81,77%,0.61,0.82
+cost,77/81,95%,0.90,
+roles: G,74/81,91%,0.82,
+roles: T,70/81,86%,0.58,
+roles: C,76/81,94%,0.87,
+roles: S,72/81,89%,0.34,
+roles: E,71/81,88%,0.72,
+roles: U,78/81,96%,0.71,
+adaptation: P,71/81,88%,0.74,
+adaptation: R,78/81,96%,0.89,
+adaptation: F,78/81,96%,0.91,
+adaptation: A,72/81,89%,0.73,

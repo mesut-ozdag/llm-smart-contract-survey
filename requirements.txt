@@ -1,0 +1,2 @@
+openpyxl>=3.1
+xlrd>=2.0   # only for scripts/01b_import_scopus_wos.py

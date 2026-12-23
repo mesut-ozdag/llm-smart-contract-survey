@@ -1,0 +1,8 @@
+﻿id,same_as,title,title_of_included_record
+668,24,SolEval: Benchmarking Large Language Models for Repository-level Solidity Smart Contract Generation,SolEval: Benchmarking Large Language Models for Repository-level Solidity Code Generation
+764,40,Advanced Smart Contract Vulnerability Detection via LLM-Powered Multi-Agent Systems,LLM-SmartAudit: Advanced Smart Contract Vulnerability Detection
+889,45,Securing Metaverse Blockchain Infrastructure: LLM-Assisted Vulnerability Detection on Solana and Algorand Smart Contracts,Prompt Engineering vs. Fine-Tuning for LLM-Based Vulnerability Detection in Solana and Algorand Smart Contracts
+961,99,HKT-SmartAudit: Distilling Lightweight Models for Smart Contract Auditing,FTSmartAudit: A Knowledge Distillation-Enhanced Framework for Automated Smart Contract Auditing Using Fine-Tuned LLMs
+1361,1359,Enhancing Reentrancy Vulnerability Detection and Repair with a Hybrid Model Framework,HMF: Enhancing reentrancy vulnerability detection and repair with a hybrid model framework
+1481,1282,Trace-Driven Automated PoC Synthesis for On-Chain Attacks,From Transactions to Exploits: Automated PoC Synthesis for Real-World DeFi Attacks
+763,59,SolMover: Feasibility of Using LLMs for Translating Smart Contracts,Teaching Machines to Code: Smart Contract Translation with LLMs

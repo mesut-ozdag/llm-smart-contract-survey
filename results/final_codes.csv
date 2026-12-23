@@ -1,0 +1,82 @@
+﻿key,system,stage,roles,adaptation,evidence,incidents,contamination,cost
+codebc,CodeBC,Development,G,F,0,0,1,0
+fsmscg,FSM-SCG,Development,GT,F,1,0,0,0
+smartcoder,SmartCoder-R1,Development,GE,F,0,0,2,0
+solbench,RAR,Development,G,R,3,0,1,1
+solagent,SolAgent,Development,GU,FA,3,0,1,1
+gptlens,GPTLens,Auditing,GC,A,0,1,0,0
+iaudit,iAudit,Auditing,CE,FA,0,1,0,0
+llmsmartaudit,LLM-SmartAudit,Auditing,CE,A,0,1,0,1
+hkt,HKT-SmartAudit,Auditing,CE,F,0,1,0,0
+smartllamadpo,Smart-LLaMA-DPO,Auditing,CE,F,0,1,1,0
+sael,SAEL,Auditing,CE,F,0,0,0,0
+mos,MOS,Auditing,CE,F,0,0,0,0
+paravul,ParaVul,Auditing,CE,RF,0,0,1,0
+smartauditflow,SmartAuditFlow,Auditing,CE,RA,0,1,0,1
+lisa,LISA,Auditing,CE,RA,0,1,1,0
+logicscan,LogicScan,Auditing,TC,R,0,1,0,1
+evovuln,EvoVuln,Auditing,GC,P,0,1,1,1
+heimdallr,Heimdallr,Auditing,TCU,RA,0,1,2,1
+shuttle,Shuttle,Auditing,C,A,0,1,2,1
+gptscan,GPTScan,Auditing,C,P,1,1,0,1
+trace,Trace,Auditing,GC,P,1,1,1,0
+ckg,CKG-LLM,Auditing,T,F,1,1,0,0
+pmdetector,PMDetector,Auditing,CE,P,1,1,1,1
+symgpt,SymGPT,Verification,T,P,2,1,1,1
+numscout,NumScout,Verification,C,P,2,0,0,1
+propertygpt,PropertyGPT,Verification,GT,R,2,1,1,0
+msg,MSG,Verification,GT,A,2,0,1,0
+flames,FLAMES,Verification,G,F,0,1,2,0
+smartify,Smartify,Repair,GC,RFA,0,0,1,0
+contracttinker,ContractTinker,Repair,GE,P,0,1,0,0
+acfix,ACFix,Repair,GC,P,1,1,1,1
+scpatcher,SCPatcher,Repair,G,R,1,0,2,0
+llm4fuzz,LLM4Fuzz,Dynamic analysis,C,P,3,1,0,1
+promfuzz,PromFuzz,Dynamic analysis,GC,P,3,1,0,1
+llama,LLAMA,Dynamic analysis,G,P,3,0,0,0
+smartfuzz,SmartFuzz,Dynamic analysis,G,A,3,0,1,0
+echofuzz,EchoFuzz,Dynamic analysis,G,P,3,0,1,0
+neuroforger,Neuroforger,Dynamic analysis,G,P,3,0,0,1
+rex,ReX,Exploit synthesis,G,P,3,1,0,1
+smartpoc,SmartPoC,Exploit synthesis,G,P,4,1,0,1
+a1,A1,Exploit synthesis,GU,A,4,1,2,1
+v2e,V2E,Exploit synthesis,G,P,4,0,1,1
+evopoc,EvoPoC,Exploit synthesis,GS,RA,4,1,2,1
+tracexp,TracExp,Exploit synthesis,GT,P,4,1,2,1
+blockgpt,BlockGPT,Attack and incident analytics,C,F,0,1,0,0
+tracellm,TraceLLM,Attack and incident analytics,SE,P,0,1,0,1
+defiscope,DeFiScope,Attack and incident analytics,C,F,1,1,1,1
+findet,FinDet,Attack and incident analytics,TCE,P,0,1,2,1
+defifusion,DeFiFusion,Attack and incident analytics,S,F,0,1,2,0
+defiscreener,DeFiScreener,Attack and incident analytics,CE,R,0,1,2,0
+txray,TxRay,Attack and incident analytics,SEU,A,4,1,2,1
+simgpt,SimilarGPT,Auditing,CE,R,0,1,0,0
+smartllmsentry,SmartLLMSentry,Auditing,T,P,1,0,1,0
+tim,TIM,Attack and incident analytics,CSEU,A,0,0,0,1
+ponzisleuth,PonziSleuth,Attack and incident analytics,CE,P,0,0,1,1
+airaclex,AiRacleX,Auditing,TCE,P,0,1,0,0
+llmbugscanner,LLMBugScanner,Auditing,C,F,0,1,0,0
+ssr,SSR,Auditing,T,P,1,1,0,0
+natlm,NATLM,Auditing,CE,R,0,0,0,0
+partitiongpt,PartitionGPT,Development,G,P,2,1,0,0
+conmover,ConMover,Development,G,RFA,3,0,0,0
+solvalid,Susan et al.,Verification,G,P,3,0,0,0
+chaintrix,Chaintrix,Auditing,C,A,3,1,0,1
+scalm,SCALM,Auditing,CE,R,0,1,0,0
+uscsa,USCSA,Auditing,CE,P,0,0,0,0
+libscan,LibScan,Auditing,CE,R,1,0,0,0
+decoupled,Decoupled Reasoning,Auditing,CE,F,0,1,2,0
+liquilm,LiquiLM,Auditing,CE,F,0,0,2,1
+primg,PRIMG,Dynamic analysis,G,P,3,0,1,0
+lasir,LASiR,Auditing,T,P,2,0,0,1
+tailored,Tailored Prompts,Auditing,CE,P,0,1,0,0
+stav,STAV,Verification,GT,A,2,1,1,1
+detectllama,Detect Llama,Auditing,C,F,0,0,0,0
+opdiffer,OpDiffer,Dynamic analysis,G,P,3,0,0,0
+unidetect,UniDetect,Attack and incident analytics,S,F,0,0,1,0
+freqcl,Continual LoRA,Auditing,C,F,0,0,1,0
+nftknow,NFT Knowledge,Auditing,C,P,0,0,0,0
+goatx,GoAT-X,Auditing,CE,R,0,1,0,1
+mlsol,LMST,Development,GT,P,1,0,0,0
+scrutineer,SCRUTINEER,Auditing,CU,RA,1,1,1,0
+risktagger,RiskTagger,Attack and incident analytics,CSE,RA,1,1,0,0

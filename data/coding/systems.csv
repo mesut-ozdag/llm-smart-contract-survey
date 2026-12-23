@@ -1,0 +1,82 @@
+﻿key,system,stage,title,link
+codebc,CodeBC,Development,CodeBC: A more secure large language model for smart contract code generation in blockchain,https://doi.org/10.1016/j.neucom.2026.133741
+fsmscg,FSM-SCG,Development,Guiding LLM-based Smart Contract Generation with Finite State Machine,https://doi.org/10.24963/ijcai.2025/653
+smartcoder,SmartCoder-R1,Development,SmartCoder-R1: Towards Secure and Explainable Smart Contract Generation with security-aware Group Relative Policy Optimization,https://doi.org/10.1145/3808104
+solbench,RAR,Development,"Towards Automated Smart Contract Generation: Evaluation, Benchmarking, and retrieval-augmented Repair",https://doi.org/10.1145/3797068
+solagent,SolAgent,Development,SolAgent: A Specialized multi-agent Framework for Solidity Code Generation,https://arxiv.org/abs/2601.23009
+gptlens,GPTLens,Auditing,Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives,https://arxiv.org/abs/2310.01152
+iaudit,iAudit,Auditing,Combining fine-tuning and LLM-based Agents for Intuitive Smart Contract Auditing with Justifications,https://arxiv.org/abs/2403.16073
+llmsmartaudit,LLM-SmartAudit,Auditing,Advanced Smart Contract Vulnerability Detection via LLM-powered multi-agent Systems,https://doi.org/10.1109/tse.2025.3597319
+hkt,HKT-SmartAudit,Auditing,HKT-SmartAudit: Distilling Lightweight Models for Smart Contract Auditing,https://doi.org/10.1109/tifs.2026.3683274
+smartllamadpo,Smart-LLaMA-DPO,Auditing,Smart-LLaMA-DPO: Reinforced Large Language Model for Explainable Smart Contract Vulnerability Detection,https://doi.org/10.1145/3728878
+sael,SAEL,Auditing,SAEL: Leveraging Large Language Models with Adaptive mixture-of-experts for Smart Contract Vulnerability Detection,https://arxiv.org/abs/2507.22371
+mos,MOS,Auditing,MOS: Towards Effective Smart Contract Vulnerability Detection through mixture-of-experts Tuning of Large Language Models,https://doi.org/10.1145/3859369
+paravul,ParaVul,Auditing,ParaVul: A Parallel Large Language Model and retrieval-augmented Framework for Smart Contract Vulnerability Detection,https://doi.org/10.1109/tifs.2026.3694661
+smartauditflow,SmartAuditFlow,Auditing,SmartAuditFlow: A Dynamic Plan-Execute Framework for Advanced Smart Contract Security Analysis,https://doi.org/10.1145/3785364
+lisa,LISA,Auditing,LISA Technical Report: An Agentic Framework for Smart Contract Auditing,https://arxiv.org/abs/2509.24698
+logicscan,LogicScan,Auditing,LogicScan: An LLM-driven Framework for Detecting Business Logic Vulnerabilities in Smart Contracts,https://arxiv.org/abs/2602.03271
+evovuln,EvoVuln,Auditing,Knowledge Over Parameters: Evolving Smart Contract Vulnerability Detection,https://arxiv.org/abs/2607.01742
+heimdallr,Heimdallr,Auditing,An Effective and cost-efficient Agentic Framework for Ethereum Smart Contract Auditing,https://arxiv.org/abs/2601.17833
+shuttle,Shuttle,Auditing,Shuttle: Workflow Evolution for Smart Contract Auditing,https://arxiv.org/abs/2611.31929
+gptscan,GPTScan,Auditing,GPTScan: Detecting Logic Vulnerabilities in Smart Contracts by Combining GPT with Program Analysis,https://doi.org/10.1145/3597503.3639117
+trace,Trace,Auditing,Trace: Securing Smart Contract Repository Against Access Control Vulnerability,https://doi.org/10.1109/tse.2026.3660900
+ckg,CKG-LLM,Auditing,CKG-LLM: LLM-assisted Detection of Smart Contract Access Control Vulnerabilities Based on Knowledge Graphs,https://doi.org/10.1145/3786582.3786817
+pmdetector,PMDetector,Auditing,LLM-powered Detection of Price Manipulation in DeFi,https://arxiv.org/abs/2510.21272
+symgpt,SymGPT,Verification,SymGPT: Auditing Smart Contracts via Combining Symbolic Execution with Large Language Models,https://doi.org/10.1145/3798217
+numscout,NumScout,Verification,NumScout: Unveiling Numerical Defects in Smart Contracts Using LLM-pruning Symbolic Execution,https://doi.org/10.1109/tse.2025.3555622
+propertygpt,PropertyGPT,Verification,PropertyGPT: LLM-driven Formal Verification of Smart Contracts through retrieval-augmented Property Generation,https://doi.org/10.14722/ndss.2025.241357
+msg,MSG,Verification,Agentic Specification Generator for Move Programs,https://doi.org/10.1109/ASE63991.2025.00110
+flames,FLAMES,Verification,FLAMES: Fine-tuning LLMs to Synthesize Invariants for Smart Contract Security,https://arxiv.org/abs/2510.21401
+smartify,Smartify,Repair,Securing Smart Contract Languages with a Unified Agentic Framework for Vulnerability Repair in Solidity and Move,https://doi.org/10.1109/AIware69974.2025.00032
+contracttinker,ContractTinker,Repair,ContractTinker: LLM-empowered Vulnerability Repair for real-world Smart Contracts,https://doi.org/10.1145/3691620.3695349
+acfix,ACFix,Repair,ACFix: Guiding LLMs With Mined Common RBAC Practices for context-aware Repair of Access Control Vulnerabilities in Smart Contracts,https://doi.org/10.1109/tse.2025.3590108
+scpatcher,SCPatcher,Repair,SCPatcher: Automated Smart Contract Code Repair via retrieval-augmented Generation and Knowledge Graph,https://doi.org/10.1145/3803437.3805558
+llm4fuzz,LLM4Fuzz,Dynamic analysis,LLM4Fuzz: Guided Fuzzing of Smart Contracts with Large Language Models,https://arxiv.org/abs/2401.11108
+promfuzz,PromFuzz,Dynamic analysis,PROMFUZZ: Leveraging LLM-driven and bug-oriented Composite Analysis for Detecting Functional Bugs in Smart Contracts,https://doi.org/10.1109/ASE63991.2025.00091
+llama,LLAMA,Dynamic analysis,LLAMA: multi-feedback Smart Contract Fuzzing Framework With LLM-guided Seed Generation,https://doi.org/10.1109/tifs.2026.3666859
+smartfuzz,SmartFuzz,Dynamic analysis,Multi-agent Collaborative Fuzzing with Continuous Reflection for Smart Contracts Vulnerability Detection,https://arxiv.org/abs/2511.12164
+echofuzz,EchoFuzz,Dynamic analysis,EchoFuzz: Empowering Smart Contract Fuzzing with Large Language Models,https://doi.org/10.1145/3744916.3773166
+neuroforger,Neuroforger,Dynamic analysis,Neuroforger: certified violation witnesses for smart contracts verification via LLMs,https://arxiv.org/abs/2605.31389
+rex,ReX,Exploit synthesis,Prompt to Pwn: Automated Exploit Generation for Smart Contracts,https://arxiv.org/abs/2508.01371
+smartpoc,SmartPoC,Exploit synthesis,SmartPoC: Validating Smart Contract Vulnerability Findings through PoC Generation and Execution,https://doi.org/10.1145/3832783.3834380
+a1,A1,Exploit synthesis,AI Agent Smart Contract Exploit Generation,https://doi.org/10.1007/978-3-032-36697-9_13
+v2e,V2E,Exploit synthesis,V2E: Validating Smart Contract Vulnerabilities through profit-driven Exploit Generation and Execution,https://doi.org/10.1145/3808108
+evopoc,EvoPoC,Exploit synthesis,EvoPoC: Automated Exploit Synthesis for DeFi Smart Contracts via Hierarchical Knowledge Graphs,https://arxiv.org/abs/2605.02868
+tracexp,TracExp,Exploit synthesis,Trace-Driven Automated PoC Synthesis for on-chain Attacks,https://doi.org/10.1145/3832783.3834332
+blockgpt,BlockGPT,Attack and incident analytics,Blockchain Large Language Models,https://arxiv.org/abs/2304.12749
+tracellm,TraceLLM,Attack and incident analytics,TraceLLM: Security Diagnosis Through Traces and Smart Contracts in Ethereum,https://arxiv.org/abs/2509.03037
+defiscope,DeFiScope,Attack and incident analytics,Detecting Various DeFi Price Manipulations with LLM Reasoning,https://doi.org/10.1109/ase63991.2025.00149
+findet,FinDet,Attack and incident analytics,From Bytecode to Intent: evidence-grounded Verification for Adversarial Smart Contract Detection,https://arxiv.org/abs/2509.18934
+defifusion,DeFiFusion,Attack and incident analytics,DeFiFusion: Combining Transaction Events with Smart Contracts to Detect Price Manipulation Attacks,https://arxiv.org/abs/2609.11008
+defiscreener,DeFiScreener,Attack and incident analytics,DeFiScreener: Efficient DeFi Attack pre-screening in Smart Contracts via Historical Case Matching,https://arxiv.org/abs/2607.22184
+txray,TxRay,Attack and incident analytics,TxRay: Agentic Postmortem of Live Blockchain Attacks,https://arxiv.org/abs/2602.01317
+simgpt,SimilarGPT,Auditing,Combining GPT and Code-Based Similarity Checking for Effective Smart Contract Vulnerability Detection,https://arxiv.org/abs/2412.18225
+smartllmsentry,SmartLLMSentry,Auditing,SmartLLMSentry: A Comprehensive LLM Based Smart Contract Vulnerability Detection Framework,https://doi.org/10.57019/jmv.1489060
+tim,TIM,Attack and incident analytics,Know Your Intent: An Autonomous Multi-Perspective LLM Agent Framework for DeFi User Transaction Intent Mining,https://arxiv.org/abs/2511.15456
+ponzisleuth,PonziSleuth,Attack and incident analytics,Semantic Sleuth: Identifying Ponzi Contracts via Large Language Models,https://doi.org/10.1145/3691620.3695055
+airaclex,AiRacleX,Auditing,AiRacleX: Automated Detection of Price Oracle Manipulations via LLM-driven Knowledge Mining and Prompt Generation,https://doi.org/10.1109/tsc.2025.3638205
+llmbugscanner,LLMBugScanner,Auditing,Large Language Model based Smart Contract Auditing with LLMBugScanner,https://arxiv.org/abs/2512.02069
+ssr,SSR,Auditing,SSR: Safeguarding Staking Rewards by Defining and Detecting Logical Defects in DeFi Staking,https://doi.org/10.1109/ase63991.2025.00054
+natlm,NATLM,Auditing,NATLM: Detecting Defects in NFT Smart Contracts Leveraging LLM,https://arxiv.org/abs/2508.01351
+partitiongpt,PartitionGPT,Development,Towards Secure Program Partitioning for Smart Contracts With LLM's in-context Learning,https://doi.org/10.1109/tse.2026.3668858
+conmover,ConMover,Development,Generating Move Smart Contracts based on Concepts,https://arxiv.org/abs/2412.12513
+solvalid,Susan et al.,Verification,Validating Solidity Code Defects using Symbolic and Concrete Execution powered by Large Language Models,https://doi.org/10.4204/eptcs.427.7
+chaintrix,Chaintrix,Auditing,CHAINTRIX: A multi-pipeline LLM-augmented framework for automated smart-contract security auditing,https://arxiv.org/abs/2605.09350
+scalm,SCALM,Auditing,No More Hidden Pitfalls? Exposing Smart Contract Bad Practices with LLM-powered Hybrid Analysis,https://doi.org/10.1145/3795692
+uscsa,USCSA,Auditing,USCSA: Evolution-Aware Security Analysis for Proxy-Based Upgradeable Smart Contracts,https://doi.org/10.1145/3786582.3786824
+libscan,LibScan,Auditing,LibScan: Smart Contract Library Misuse Detection with Iterative Feedback and Static Verification,https://doi.org/10.1016/j.bcra.2026.100521
+decoupled,Decoupled Reasoning,Auditing,Decoupled Smart Contract Audits: Lightweight LLM Framework via Distillation and Aggregation,https://doi.org/10.1109/icws72778.2026.00118
+liquilm,LiquiLM,Auditing,LiquiLM: Bridging the Semantic Gap in Liquidity Flaw Audit via DCN and LLMs,https://arxiv.org/abs/2604.03860
+primg,PRIMG,Dynamic analysis,PRIMG : Efficient LLM-driven Test Generation Using Mutant Prioritization,https://doi.org/10.1145/3756681.3756991
+lasir,LASiR,Auditing,"One Signature, Multiple Payments: Demystifying and Detecting Signature Replay Vulnerabilities in Smart Contracts",https://doi.org/10.1145/3744916.3773198
+tailored,Tailored Prompts,Auditing,"Tailored Prompts, Targeted Protection: Vulnerability-Specific LLM Analysis for Smart Contracts",https://arxiv.org/abs/2605.03697
+stav,STAV,Verification,STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration,https://arxiv.org/abs/2612.12784
+detectllama,Detect Llama,Auditing,Detect Llama - Finding Vulnerabilities in Smart Contracts Using Large Language Models,https://doi.org/10.1007/978-981-97-5101-3_23
+opdiffer,OpDiffer,Dynamic analysis,OpDiffer: LLM-assisted Opcode-Level Differential Testing of Ethereum Virtual Machine,https://doi.org/10.1145/3728946
+unidetect,UniDetect,Attack and incident analytics,UniDetect: LLM-driven Universal Fraud Detection across Heterogeneous Blockchains,https://arxiv.org/abs/2604.12329
+freqcl,Continual LoRA,Auditing,Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models,https://arxiv.org/abs/2608.19680
+nftknow,NFT Knowledge,Auditing,Ethereum NFT Smart Contracts: Knowledge-Guided Vulnerability Detection with LLM and Code Slicing,https://arxiv.org/abs/2607.21983
+goatx,GoAT-X,Auditing,GoAT-X: A Graph of Auditing Thoughts for Securing Token Transactions in Cross-Chain Contracts,https://arxiv.org/abs/2604.24341
+mlsol,LMST,Development,Generation of Optimized Solidity Code for Machine Learning Models using LLMs,https://doi.org/10.1109/ICBC64466.2025.11114660
+scrutineer,SCRUTINEER,Auditing,SCRUTINEER: Detecting Logic-Level Usage Violations of Reusable Components in Smart Contracts,https://arxiv.org/abs/2511.11411
+risktagger,RiskTagger,Attack and incident analytics,RISKTAGGER: Evidence-Guided LLM Agent for Post-Incident Forensic Analysis of Money Laundering in Web3,https://arxiv.org/abs/2510.17848

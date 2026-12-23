@@ -1,0 +1,210 @@
+﻿key,title,year,type,basis,coded system
+a1,AI Agent Smart Contract Exploit Generation,2027,primary study,full text,yes
+abfbench,ABF-Bench: A Verifiable Benchmark for Agentic Blockchain Forensics,2026,primary study,full text,
+acbench,Have We Solved Access Control Vulnerability Detection in Smart Contracts? A Benchmark Study,2025,primary study,abstract or bibliographic record,
+accounting,Detecting Bugs with Substantial Monetary Consequences by LLM and Rule-based Reasoning,2024,primary study,abstract or bibliographic record,
+acfix,ACFix: Guiding LLMs With Mined Common RBAC Practices for context-aware Repair of Access Control Vulnerabilities in Smart Contracts,2025,primary study,full text,yes
+advscanner,AdvSCanner: Generating Adversarial Smart Contracts to Exploit Reentrancy Vulnerabilities Using LLM and Static Analysis,2024,primary study,abstract or bibliographic record,
+airaclex,AiRacleX: Automated Detection of Price Oracle Manipulations via LLM-driven Knowledge Mining and Prompt Generation,2026,primary study,full text,yes
+aislr,Artificial Intelligence for Security Analysis of Smart Contracts: A Systematic Review,2026,background or secondary study,abstract or bibliographic record,
+alsunaidi,Leveraging Machine Learning Models to Improve Smart Contract Security: A Survey of Vulnerabilities and Detection Methods,2025,background or secondary study,abstract or bibliographic record,
+atzei,A Survey of Attacks on Ethereum Smart Contracts (SoK),2017,background or secondary study,abstract or bibliographic record,
+autoscar,When Tools Disagree: Agentic Adjudication and Repair of Smart Contract Vulnerabilities,2026,primary study,abstract or bibliographic record,
+bartoletti,LLMs as verification oracles for Solidity,2027,primary study,full text,
+bastet,Bastet: A fine-grained expert-labeled Dataset for DeFi Smart Contract Vulnerability Detection,2026,primary study,full text,
+belma,BELMA: Integrating Formal Verification and Large Language Models for Enhanced Smart Contract Security,2026,primary study,abstract or bibliographic record,
+blockbench,BlockBench: Contamination-controlled evaluation of large language models for code analysis,2026,primary study,abstract or bibliographic record,
+blockgpt,Blockchain Large Language Models,2023,primary study,full text,yes
+blocklens,BlockLens: Detecting Malicious Transactions in Ethereum Using LLM Techniques,2026,primary study,abstract or bibliographic record,
+boisolana,Prompt Engineering vs. fine-tuning for LLM-based Vulnerability Detection in Solana and Algorand Smart Contracts,2025,primary study,full text,
+canit,Smart Contract Vulnerability Detection Empowered by LLM: Can It Really Work?,2026,primary study,abstract or bibliographic record,
+chaintrix,CHAINTRIX: A multi-pipeline LLM-augmented framework for automated smart-contract security auditing,2026,primary study,full text,yes
+chaliasos,Smart Contract and DeFi Security Tools: Do They Meet the Needs of Practitioners?,2024,background or secondary study,abstract or bibliographic record,
+chen,When ChatGPT Meets Smart Contract Vulnerability Detection: How Far Are We?,2025,primary study,full text,
+ckg,CKG-LLM: LLM-assisted Detection of Smart Contract Access Control Vulnerabilities Based on Knowledge Graphs,2026,primary study,full text,yes
+codebc,CodeBC: A more secure large language model for smart contract code generation in blockchain,2026,primary study,full text,yes
+codexplain,From Cryptic to Clear---Training on LLM Explanations to Detect Smart Contract Vulnerabilities,2026,primary study,abstract or bibliographic record,
+composability,A Systematic Survey of DeFi Composability: From Code Correctness to Protocol Robustness,2026,background or secondary study,abstract or bibliographic record,
+conmover,Generating Move Smart Contracts based on Concepts,2024,primary study,full text,yes
+contractlens,ContractLens: Latent Security Knowledge for Malicious Smart Contract Detection,2026,primary study,full text,
+contracttinker,ContractTinker: LLM-empowered Vulnerability Repair for real-world Smart Contracts,2024,primary study,full text,yes
+cyberchain,CyberChainBench: Can AI Agents Secure Smart Contracts Against real-world on-chain Vulnerabilities?,2026,primary study,full text,
+david,Do you still need a manual smart contract audit?,2023,primary study,full text,
+daviddecomp,Decompiling Smart Contracts with a Large Language Model,2025,primary study,full text,
+dbcgpt,Extracting Formal Smart-Contract Specifications from Natural Language with LLMs,2024,primary study,abstract or bibliographic record,
+deception,The Deception Delta: Adversarial Evaluation of LLM-based Smart Contract Bytecode Forensics,2026,primary study,full text,
+decoupled,Decoupled Smart Contract Audits: Lightweight LLM Framework via Distillation and Aggregation,2026,primary study,full text,yes
+defialigner,DeFiAligner: Leveraging Symbolic Analysis and Large Language Models for Inconsistency Detection in Decentralized Finance,2024,primary study,abstract or bibliographic record,
+defifusion,DeFiFusion: Combining Transaction Events with Smart Contracts to Detect Price Manipulation Attacks,2026,primary study,full text,yes
+defiscope,Detecting Various DeFi Price Manipulations with LLM Reasoning,2025,primary study,full text,yes
+defiscreener,DeFiScreener: Efficient DeFi Attack pre-screening in Smart Contracts via Historical Case Matching,2026,primary study,full text,yes
+dellmguard,When Verified Source Becomes Attack Input: Defending Smart Contracts Against LLM-based Vulnerability Scanning,2026,primary study,full text,
+detectllama,Detect Llama - Finding Vulnerabilities in Smart Contracts Using Large Language Models,2024,primary study,full text,yes
+disco,DiSCo: Towards Decompiling EVM Bytecode to Source Code using Large Language Models,2025,primary study,abstract or bibliographic record,
+do,Evaluating the Vulnerability Landscape of LLM-generated Smart Contracts,2026,primary study,full text,
+durieux,"Empirical review of automated analysis tools on 47,587 Ethereum smart contracts",2020,background or secondary study,abstract or bibliographic record,
+echidna,"Echidna: effective, usable, and fast fuzzing for smart contracts",2020,background or secondary study,abstract or bibliographic record,
+echofuzz,EchoFuzz: Empowering Smart Contract Fuzzing with Large Language Models,2026,primary study,full text,yes
+elsa,Augmenting Multi-technique Static Analysis with Large Language Models: A Neuro-symbolic Approach to Smart Contract Vulnerability Detection,2026,primary study,abstract or bibliographic record,
+equivsage,EquivSage: LLM-assisted Detection of EVM-Inequivalent Code Smells in Multi-chain Reuse Contracts,2026,primary study,abstract or bibliographic record,
+evmbench,EVMbench: Evaluating AI Agents on Smart Contract Security,2026,primary study,full text,
+evopoc,EvoPoC: Automated Exploit Synthesis for DeFi Smart Contracts via Hierarchical Knowledge Graphs,2026,primary study,full text,yes
+evovuln,Knowledge Over Parameters: Evolving Smart Contract Vulnerability Detection,2026,primary study,full text,yes
+evullm,EVuLLM: Ethereum Smart Contract Vulnerability Detection Using Large Language Models,2025,primary study,abstract or bibliographic record,
+execrepair,Repairing DeFi Vulnerabilities: Benchmarking LLMs with Executable Solidity Exploits,2025,primary study,abstract or bibliographic record,
+faultseeker,Faultseeker: LLM-empowered Framework for Blockchain Transaction Fault Localization,2025,primary study,abstract or bibliographic record,
+findet,From Bytecode to Intent: evidence-grounded Verification for Adversarial Smart Contract Detection,2027,primary study,full text,yes
+flames,FLAMES: Fine-tuning LLMs to Synthesize Invariants for Smart Contract Security,2025,primary study,full text,yes
+forge,FORGE: An LLM-driven Framework for large-scale Smart Contract Vulnerability Dataset Construction,2026,primary study,full text,
+fpshield,Automatic Inspection of Static Application Security Testing (SAST) Reports via Large Language Model Reasoning,2025,primary study,abstract or bibliographic record,
+freqcl,Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models,2026,primary study,full text,yes
+frozen,Benchmarking the reliability of frozen Code LLMs for smart-contract vulnerability decisions,2026,primary study,abstract or bibliographic record,
+fsmscg,Guiding LLM-based Smart Contract Generation with Finite State Machine,2025,primary study,full text,yes
+fuzzsurvey,"A Systematic Survey of Smart Contract Fuzzing: Methods, Techniques, and Architectures for Ethereum and Beyond",2026,background or secondary study,abstract or bibliographic record,
+gasagent,GasAgent: A multi-agent Framework for Automated Gas Optimization in Smart Contracts,2025,primary study,full text,
+gaswaste,Unearthing Gas-Wasting Code Smells in Smart Contracts With Large Language Models,2025,primary study,abstract or bibliographic record,
+giant,On the Shoulders of Giants: Empowering Automated Smart Contract Auditing via the GiAnt Corpus,2026,primary study,full text,
+goatx,GoAT-X: A Graph of Auditing Thoughts for Securing Token Transactions in Cross-Chain Contracts,2026,primary study,full text,yes
+gptlens,Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives,2023,primary study,full text,yes
+gptscan,GPTScan: Detecting Logic Vulnerabilities in Smart Contracts by Combining GPT with Program Analysis,2024,primary study,full text,yes
+hazards,Three Measurement Hazards in Analyzer-in-the-Loop Repair of Smart Contracts,2026,primary study,abstract or bibliographic record,
+he,Large Language Models for Blockchain Security: A Systematic Literature Review,2024,background or secondary study,full text,
+heimdallr,An Effective and cost-efficient Agentic Framework for Ethereum Smart Contract Auditing,2026,primary study,full text,yes
+hkt,HKT-SmartAudit: Distilling Lightweight Models for Smart Contract Auditing,2026,primary study,full text,yes
+hou,Large Language Models for Software Engineering: A Systematic Literature Review,2024,background or secondary study,abstract or bibliographic record,
+hyperion,Hyperion: Unveiling DApp inconsistencies using LLM and dataflow-guided symbolic execution,2025,primary study,abstract or bibliographic record,
+iaudit,Combining fine-tuning and LLM-based Agents for Intuitive Smart Contract Auditing with Justifications,2025,primary study,full text,yes
+ince,Generative Large Language Model usage in Smart Contract Vulnerability Detection,2025,background or secondary study,full text,
+intent2tx,Intent2Tx: Benchmarking LLMs for Translating Natural Language Intents into Ethereum Transactions,2026,primary study,full text,
+ityfuzz,ItyFuzz: Snapshot-Based Fuzzer for Smart Contract,2023,background or secondary study,abstract or bibliographic record,
+iuliano,When LLM Architectures Meet Smart Contract Vulnerability Detection: a Replication Study,2026,primary study,full text,
+judge,Judging LLM-as-a-judge with MT-Bench and Chatbot Arena,2023,background or secondary study,abstract or bibliographic record,
+kappa,A Coefficient of Agreement for Nominal Scales,1960,background or secondary study,abstract or bibliographic record,
+kitchenham,Systematic literature reviews in software engineering -- A systematic literature review,2009,background or secondary study,abstract or bibliographic record,
+landis,The Measurement of Observer Agreement for Categorical Data,1977,background or secondary study,abstract or bibliographic record,
+lasir,"One Signature, Multiple Payments: Demystifying and Detecting Signature Replay Vulnerabilities in Smart Contracts",2026,primary study,full text,yes
+lever,Towards Trustworthy Smart Contract Synthesis: A multi-agent Framework with Lean-Based Verification,2026,primary study,abstract or bibliographic record,
+libscan,LibScan: Smart Contract Library Misuse Detection with Iterative Feedback and Static Verification,2026,primary study,full text,yes
+lineage,LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale,2026,primary study,full text,
+liquilm,LiquiLM: Bridging the Semantic Gap in Liquidity Flaw Audit via DCN and LLMs,2026,primary study,full text,yes
+lisa,LISA Technical Report: An Agentic Framework for Smart Contract Auditing,2025,primary study,full text,yes
+llama,LLAMA: multi-feedback Smart Contract Fuzzing Framework With LLM-guided Seed Generation,2026,primary study,full text,yes
+llm4fuzz,LLM4Fuzz: Guided Fuzzing of Smart Contracts with Large Language Models,2024,primary study,full text,yes
+llm4vuln,LLM4Vuln: A Unified Evaluation Framework for Decoupling and Enhancing LLMs' Vulnerability Reasoning,2024,primary study,full text,
+llmbugscanner,Large Language Model based Smart Contract Auditing with LLMBugScanner,2025,primary study,full text,yes
+llmsmartaudit,Advanced Smart Contract Vulnerability Detection via LLM-powered multi-agent Systems,2025,primary study,full text,yes
+logicscan,LogicScan: An LLM-driven Framework for Detecting Business Logic Vulnerabilities in Smart Contracts,2026,primary study,full text,yes
+magen,MAGen: Multi-agent smart contract generation with automated testing and verification,2027,primary study,abstract or bibliographic record,
+migliaccio,Automated Vulnerability Injection in Smart Contracts Using Large Language Models,2026,primary study,full text,
+migrate,Don't Just Translate: Verify - LLM-guided Solidity Migration with Semantic Guarantees,2026,primary study,abstract or bibliographic record,
+mlsol,Generation of Optimized Solidity Code for Machine Learning Models using LLMs,2025,primary study,full text,yes
+mos,MOS: Towards Effective Smart Contract Vulnerability Detection through mixture-of-experts Tuning of Large Language Models,2026,primary study,full text,yes
+msg,Agentic Specification Generator for Move Programs,2025,primary study,full text,yes
+natlm,NATLM: Detecting Defects in NFT Smart Contracts Leveraging LLM,2025,primary study,full text,yes
+neuroforger,Neuroforger: certified violation witnesses for smart contracts verification via LLMs,2026,primary study,full text,yes
+nftknow,Ethereum NFT Smart Contracts: Knowledge-Guided Vulnerability Detection with LLM and Code Slicing,2026,primary study,full text,yes
+numscout,NumScout: Unveiling Numerical Defects in Smart Contracts Using LLM-pruning Symbolic Execution,2025,primary study,full text,yes
+obfus,A Systematic Study of Code Obfuscation Against LLM-based Vulnerability Detection,2025,primary study,full text,
+okundia,Large Language Models for Blockchain Security and Analytics: A Survey,2026,background or secondary study,abstract or bibliographic record,
+opdiffer,OpDiffer: LLM-assisted Opcode-Level Differential Testing of Ethereum Virtual Machine,2025,primary study,full text,yes
+openalex,"OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts",2022,background or secondary study,abstract or bibliographic record,
+oyente,Making Smart Contracts Smarter,2016,background or secondary study,abstract or bibliographic record,
+pacer,"The Path Tells, the Context Decides: LLM-guided Rug Pull Detection via Permission-to-Asset Paths",2026,primary study,abstract or bibliographic record,
+paravul,ParaVul: A Parallel Large Language Model and retrieval-augmented Framework for Smart Contract Vulnerability Detection,2026,primary study,full text,yes
+parrot,Automatic smart contract generation through LLMs: When the stochastic parrot fails,2024,primary study,abstract or bibliographic record,
+partitiongpt,Towards Secure Program Partitioning for Smart Contracts With LLM's in-context Learning,2026,primary study,full text,yes
+petersen,Guidelines for conducting systematic mapping studies in software engineering: An update,2015,background or secondary study,abstract or bibliographic record,
+pmdetector,LLM-powered Detection of Price Manipulation in DeFi,2025,primary study,full text,yes
+ponzilicle,Decomposing Ponzi Schemes: Multi-aspect Lifecycle Analysis for Detecting Fraudulent Smart Contracts,2026,primary study,abstract or bibliographic record,
+ponzisleuth,Semantic Sleuth: Identifying Ponzi Contracts via Large Language Models,2024,primary study,full text,yes
+primg,PRIMG : Efficient LLM-driven Test Generation Using Mutant Prioritization,2025,primary study,full text,yes
+prisma,The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,2021,background or secondary study,abstract or bibliographic record,
+promfuzz,PROMFUZZ: Leveraging LLM-driven and bug-oriented Composite Analysis for Detecting Functional Bugs in Smart Contracts,2025,primary study,full text,yes
+propertygpt,PropertyGPT: LLM-driven Formal Verification of Smart Contracts through retrieval-augmented Property Generation,2025,primary study,full text,yes
+qgs,Identifying relevant studies in software engineering,2011,background or secondary study,abstract or bibliographic record,
+rcaudit,Evidence-grounded Logic Vulnerability Detection for Smart Contracts via Runtime Context Reasoning,2026,primary study,abstract or bibliographic record,
+reentllm,Reentrancy Detection in the Age of LLMs,2026,primary study,full text,
+reevm,Re-Evaluating EVMBench: Are AI Agents Ready for Smart Contract Security?,2026,primary study,full text,
+repairreason,Evaluating Reasoning Strategies for LLM-based Repair of Solidity Smart Contracts,2026,primary study,abstract or bibliographic record,
+repairslr,Automated Repair of Smart Contract Vulnerabilities: A Systematic Literature Review,2024,background or secondary study,abstract or bibliographic record,
+rex,Prompt to Pwn: Automated Exploit Generation for Smart Contracts,2026,primary study,full text,yes
+riskscope,RiskScope: Pre-audit Triage for Incentive and Control Risks in Smart Contracts,2026,primary study,abstract or bibliographic record,
+risktagger,RISKTAGGER: Evidence-Guided LLM Agent for Post-Incident Forensic Analysis of Money Laundering in Web3,2025,primary study,full text,yes
+sael,SAEL: Leveraging Large Language Models with Adaptive mixture-of-experts for Smart Contract Vulnerability Detection,2025,primary study,full text,yes
+sallou,Breaking the Silence: the Threats of Using LLMs in Software Engineering,2024,background or secondary study,abstract or bibliographic record,
+salzano,"Beyond Code Similarity: Benchmarking the Plausibility, Efficiency, and Complexity of LLM-generated Smart Contracts",2025,primary study,full text,
+scalm,No More Hidden Pitfalls? Exposing Smart Contract Bad Practices with LLM-powered Hybrid Analysis,2026,primary study,full text,yes
+scbench,SC-Bench: A large-scale Dataset for Smart Contract Auditing,2025,primary study,full text,
+sccllm,Automatic Smart Contract Comment Generation via Large Language Models and in-context Learning,2024,primary study,full text,
+scdbench,SCDBench: A Benchmark for LLM-based Smart Contract Decompilers,2026,primary study,full text,
+scpatcher,SCPatcher: Automated Smart Contract Code Repair via retrieval-augmented Generation and Knowledge Graph,2026,primary study,full text,yes
+scrutineer,SCRUTINEER: Detecting Logic-Level Usage Violations of Reusable Components in Smart Contracts,2025,primary study,full text,yes
+se4sc,SE4SC-LLM: an LLM-augmented symbolic execution framework for smart contracts,2026,primary study,abstract or bibliographic record,
+secchain,SecChain: Operationalizing Security Guidelines for Multi-agent Smart Contract Generation,2026,primary study,abstract or bibliographic record,
+shuttle,Shuttle: Workflow Evolution for Smart Contract Auditing,2026,primary study,full text,yes
+simgpt,Combining GPT and Code-Based Similarity Checking for Effective Smart Contract Vulnerability Detection,2024,primary study,full text,yes
+skills,"Demystifying Agent Skills for Smart Contract Auditing: Design, Effectiveness, Behavioral Impact",2026,primary study,full text,
+slither,Slither: A Static Analysis Framework for Smart Contracts,2019,background or secondary study,abstract or bibliographic record,
+smartauditflow,SmartAuditFlow: A Dynamic Plan-Execute Framework for Advanced Smart Contract Security Analysis,2026,primary study,full text,yes
+smartcoder,SmartCoder-R1: Towards Secure and Explainable Smart Contract Generation with security-aware Group Relative Policy Optimization,2026,primary study,full text,yes
+smartcomment,Detecting Code-Comment Inconsistencies in Smart Contracts by Combining LLM and Program Analysis,2026,primary study,abstract or bibliographic record,
+smartdecompiler,SmartDecompiler-R1: Enhancing Faithful and Explainable Smart Contract Bytecode Decompilation with Reinforcement Learning,2026,primary study,abstract or bibliographic record,
+smartfuzz,Multi-agent Collaborative Fuzzing with Continuous Reflection for Smart Contracts Vulnerability Detection,2025,primary study,full text,yes
+smarthalo,Augmenting Smart Contract Decompiler Output Through fine-grained Dependency Analysis and LLM-facilitated Semantic Recovery,2025,primary study,full text,
+smartify,Securing Smart Contract Languages with a Unified Agentic Framework for Vulnerability Repair in Solidity and Move,2025,primary study,full text,yes
+smartllamadpo,Smart-LLaMA-DPO: Reinforced Large Language Model for Explainable Smart Contract Vulnerability Detection,2025,primary study,full text,yes
+smartllmsentry,SmartLLMSentry: A Comprehensive LLM Based Smart Contract Vulnerability Detection Framework,2024,primary study,full text,yes
+smartpoc,SmartPoC: Validating Smart Contract Vulnerability Findings through PoC Generation and Execution,2026,primary study,full text,yes
+smcfixer,Bridging Solidity Evolution Gaps: An LLM-enhanced Approach for Smart Contract Compilation Error Resolution,2025,primary study,full text,
+sochecker,Identifying Smart Contract Security Issues in Code Snippets from Stack Overflow,2024,primary study,full text,
+solagent,SolAgent: A Specialized multi-agent Framework for Solidity Code Generation,2026,primary study,full text,yes
+solbehave,SolBehave: Evaluating the Behavioural Correctness of LLM-generated Smart Contracts,2026,primary study,full text,
+solbench,"Towards Automated Smart Contract Generation: Evaluation, Benchmarking, and retrieval-augmented Repair",2026,primary study,full text,yes
+solcontracteval,SolContractEval: A Benchmark for Evaluating contract-level Solidity Code Generation,2025,primary study,full text,
+soleval,SolEval: Benchmarking Large Language Models for Repository-level Solidity Smart Contract Generation,2025,primary study,full text,
+solforge,SolForge: A Large Language Model-Based Approach for the Differential Testing of Solidity Compilers,2026,primary study,abstract or bibliographic record,
+solmover,SolMover: Smart Contract Code Translation Based on Concepts,2024,primary study,full text,
+solvalid,Validating Solidity Code Defects using Symbolic and Concrete Execution powered by Large Language Models,2025,primary study,full text,yes
+spsyn,SPSYN: Synthesizing DeFi Price-Manipulation Exploits via Semantic Recovery and State-Guided Search,2026,primary study,abstract or bibliographic record,
+ssib,SSIB: A Security-Centric Benchmark and Multi-agent Framework for Detecting Stablecoin-Specific Vulnerabilities,2027,primary study,abstract or bibliographic record,
+ssr,SSR: Safeguarding Staking Rewards by Defining and Detecting Logical Defects in DeFi Staking,2025,primary study,full text,yes
+stav,STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration,2026,primary study,full text,yes
+stiehle,On LLM-assisted Generation of Smart Contracts from Business Processes,2026,primary study,full text,
+storhaug,Efficient Avoidance of Vulnerabilities in Auto-completed Smart Contract Code Using Vulnerability-constrained Decoding,2023,primary study,full text,
+suigpt,SuiGPT MAD: Move AI Decompiler to Improve Transparency and Auditability on non-open-source Blockchain Smart Contract,2025,primary study,full text,
+susan,"Benchmarking LLM-based Static Analysis for Secure Smart Contract Development: Reliability, Limitations, and Potential Hybrid Solutions",2026,primary study,full text,
+symgpt,SymGPT: Auditing Smart Contracts via Combining Symbolic Execution with Large Language Models,2026,primary study,full text,yes
+synapse,Thought Is All You Need: Smart Contract Vulnerability Detection with Thought-Augmented Large Language Model,2026,primary study,abstract or bibliographic record,
+tailored,"Tailored Prompts, Targeted Protection: Vulnerability-Specific LLM Analysis for Smart Contracts",2026,primary study,full text,yes
+tim,Know Your Intent: An Autonomous Multi-Perspective LLM Agent Framework for DeFi User Transaction Intent Mining,2025,primary study,full text,yes
+toyoda,Blockchain Data Analysis in the Era of large-language Models,2024,background or secondary study,full text,
+trace,Trace: Securing Smart Contract Repository Against Access Control Vulnerability,2026,primary study,full text,yes
+trace01,AI Generation of Smart Contract for Decentralized Autonomous Applications,2025,primary study,abstract and bibliographic record,
+trace02,Knowdit: Agentic Smart Contract Vulnerability Detection with Auditing Knowledge Summarization,2026,primary study,abstract and bibliographic record,
+trace03,A Security-Centric Multi-Objective Modeling Approach for Predicting Vulnerabilities in Decentralized Smart Contracts,2026,primary study,abstract and bibliographic record,
+trace04,PoCo: Agentic Proof-of-Concept Exploit Generation for Smart Contracts,2026,primary study,abstract and bibliographic record,
+trace05,EVM-QuestBench: An Execution-Grounded Benchmark for Natural-Language Transaction Code Generation,2026,primary study,abstract and bibliographic record,
+trace06,Beyond Detection: Agentic Attack Synthesis and Simulation for Smart Contracts,2026,primary study,abstract and bibliographic record,
+trace07,RAPO-Sol: Retrieval-Augmented Preference Optimization for Repository-Level Solidity Code Generation,2026,primary study,abstract and bibliographic record,
+trace08,CryptoFlowBench: Benchmarking Multi-Hop Reasoning on Blockchains for Cryptocurrency Fund Tracing,2026,primary study,abstract and bibliographic record,
+trace09,Beyond Copying: Lifelong Smart Contract Security Task Construction via Protocol Mutation,2026,primary study,abstract and bibliographic record,
+trace10,Measuring Where Intent Gets Lost in Agentic Smart Contract Synthesis,2026,primary study,abstract and bibliographic record,
+trace11,Reg2Chain: bridging regulations to blockchain through automated smart contract generation,2026,primary study,abstract and bibliographic record,
+trace12,"Evaluating Open-Weight LLMs for Hyperledger Fabric Chaincode Security: Complementarity, Coverage, and Limitations",2026,primary study,abstract and bibliographic record,
+tracellm,TraceLLM: Security Diagnosis Through Traces and Smart Contracts in Ethereum,2025,primary study,full text,yes
+tracexp,Trace-Driven Automated PoC Synthesis for on-chain Attacks,2026,primary study,full text,yes
+transfer,Do smart contract auditing results transfer across datasets? A two-benchmark empirical study of static and LLM-based security tools,2026,primary study,abstract or bibliographic record,
+txray,TxRay: Agentic Postmortem of Live Blockchain Attacks,2026,primary study,full text,yes
+txrca,TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from on-chain Evidence,2026,primary study,full text,
+unidetect,UniDetect: LLM-driven Universal Fraud Detection across Heterogeneous Blockchains,2026,primary study,full text,yes
+uscsa,USCSA: Evolution-Aware Security Analysis for Proxy-Based Upgradeable Smart Contracts,2026,primary study,full text,yes
+v2e,V2E: Validating Smart Contract Vulnerabilities through profit-driven Exploit Generation and Execution,2026,primary study,full text,yes
+veriexploit,VeriExploit: Automatic Bug Reproduction in Smart Contracts via LLMs and Formal Methods,2025,primary study,abstract or bibliographic record,
+wahid,Towards LLM-assisted high-quality Property Generation for Solidity Smart Contracts,2026,primary study,full text,
+wijayakoon,Legal Compliance Evaluation of Smart Contracts Generated By Large Language Models,2025,primary study,full text,
+wohlin,Guidelines for snowballing in systematic literature studies and a replication in software engineering,2014,methodological reference,bibliographic record,
+xiaologic,Logic Meets Magic: LLMs Cracking Smart Contract Vulnerabilities,2025,primary study,full text,
+yurag,Retrieval Augmented Generation Integrated Large Language Models in Smart Contract Vulnerability Detection,2024,primary study,full text,
+zeroshot,Benchmarking Zero-Shot Reasoning Approaches for Error Detection in Solidity Smart Contracts,2026,primary study,full text,
+zhangdemyst,Demystifying Exploitable Bugs in Smart Contracts,2023,background or secondary study,abstract or bibliographic record,
+zhousok,SoK: Decentralized Finance (DeFi) Attacks,2023,background or secondary study,abstract or bibliographic record,

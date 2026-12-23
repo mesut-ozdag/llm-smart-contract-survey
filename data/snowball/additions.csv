@@ -1,0 +1,13 @@
+﻿id,title,first_year,year,venue,doi,arxiv,found_in,stage
+S01,AI Generation of Smart Contract for Decentralized Autonomous Applications,2025,2025,"Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",10.58346/jowua.2025.i1.027,,OpenAlex snowballing (forward),Development
+S02,Knowdit: Agentic Smart Contract Vulnerability Detection with Auditing Knowledge Summarization,2026,2026,arXiv,,2603.26270,OpenAlex snowballing (both),Auditing
+S03,A Security-Centric Multi-Objective Modeling Approach for Predicting Vulnerabilities in Decentralized Smart Contracts,2026,2026,2026 9th International Conference on Inventive Computation Technologies (ICICT),10.1109/icict68280.2026.11511025,,OpenAlex snowballing (forward),Auditing
+S04,PoCo: Agentic Proof-of-Concept Exploit Generation for Smart Contracts,2026,2026,ACM Transactions on Software Engineering and Methodology,10.1145/3816704,,OpenAlex snowballing (both),Exploit synthesis
+S05,EVM-QuestBench: An Execution-Grounded Benchmark for Natural-Language Transaction Code Generation,2026,2026,Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),10.18653/v1/2026.acl-long.1642,,OpenAlex snowballing (backward),Development
+S06,Beyond Detection: Agentic Attack Synthesis and Simulation for Smart Contracts,2026,2026,arXiv,,2607.15673,OpenAlex snowballing (both),Exploit synthesis
+S07,RAPO-Sol: Retrieval-Augmented Preference Optimization for Repository-Level Solidity Code Generation,2026,2026,arXiv,,2610.08429,OpenAlex snowballing (forward),Development
+S08,CryptoFlowBench: Benchmarking Multi-Hop Reasoning on Blockchains for Cryptocurrency Fund Tracing,2026,2026,arXiv,,2610.16449,OpenAlex snowballing (forward),Attack and incident analytics
+S09,Beyond Copying: Lifelong Smart Contract Security Task Construction via Protocol Mutation,2026,2026,arXiv,,2610.32453,OpenAlex snowballing (forward),Auditing
+S10,Measuring Where Intent Gets Lost in Agentic Smart Contract Synthesis,2026,2026,arXiv,,2610.37830,OpenAlex snowballing (forward),Development
+S11,Reg2Chain: bridging regulations to blockchain through automated smart contract generation,2026,2026,Frontiers in Blockchain,10.3389/fbloc.2026.2009615,,OpenAlex snowballing (forward),Development
+S12,"Evaluating Open-Weight LLMs for Hyperledger Fabric Chaincode Security: Complementarity, Coverage, and Limitations",2026,2026,2026 22nd International Conference on Network and Service Management (CNSM),10.23919/cnsm71600.2026.11814723,,OpenAlex snowballing (forward),Auditing

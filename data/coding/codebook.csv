@@ -1,0 +1,24 @@
+field,code,definition
+roles,G,"Generator: writes an artifact (contract, patch, invariant, test, transaction sequence)"
+roles,T,Translator: moves between representations
+roles,C,Classifier: assigns a label or score
+roles,S,Synthesizer: merges heterogeneous signals
+roles,E,Explainer: produces a rationale for a human reader
+roles,U,Tool user: decides which external program to call and acts on the answer
+adaptation,P,Prompting only
+adaptation,R,Retrieval
+adaptation,F,Fine-tuning or other training
+adaptation,A,"Agentic: several cooperating model instances, or a model that selects tools"
+evidence,E0,"No check, or the check is another LLM"
+evidence,E1,"Static artifact: compiler, static analyzer, graph query, or deterministic rule must agree"
+evidence,E2,"Formal: symbolic executor, SMT solver, or prover decides"
+evidence,E3,"Execution: tests, fuzzing, or an exploit test is run"
+evidence,E4,Economic effect: the run must show a gain or state change an attacker would seek
+evidence,rule 1,The check must act on the reported output
+evidence,rule 2,A tool report that is only added to the prompt does not count
+evidence,rule 3,A check used only during training does not count
+incidents,yes/no,"Evaluated on real attacks, CVEs, or professional audit findings"
+contamination,2,"Controlled in the experiment (cutoff split, removal of duplicates across splits, exposure strata)"
+contamination,1,Discussed or partly handled
+contamination,0,No treatment found
+cost,yes/no,Money or tokens spent on the model are reported

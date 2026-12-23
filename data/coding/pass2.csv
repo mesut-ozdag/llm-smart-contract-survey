@@ -1,0 +1,82 @@
+key,roles,adaptation,evidence,incidents,contamination,cost,note
+codebc,G,F,0,0,1,0,No check at inference; human-written instructions claimed to remove leakage though OpenZeppelin code may be known.
+fsmscg,GT,F,1,0,0,0,solc compile errors and Slither findings are fed back to regenerate contract; no contamination treatment
+smartcoder,GE,F,0,0,2,0,"Compiler and security checks act only as training rewards, not at inference; disjoint splits with Jaccard dedup"
+solbench,G,R,3,0,1,1,"Executor compiles and differentially fuzzes, errors trigger repair; overlap with The Stack measured (25.49%) and discussed"
+solagent,GU,FA,3,0,2,1,Forge tests and Slither feedback drive refinement loop; distillation uses held-out 20% test set to avoid leakage
+gptlens,CE,A,0,1,0,0,"LLM critic agent scores auditor agents' findings, purely LLM-driven; 13 CVE contracts, no contamination treatment"
+iaudit,CE,FA,0,1,0,0,Ranker and Critic LLM agents debate and majority voting; only plain train/validation/test split
+llmsmartaudit,CE,A,0,1,0,1,"Agents converse and exchange roles, no external check; Code4rena real-world set; maximum 1 USD per contract"
+hkt,CE,F,0,1,0,0,Distilled student outputs findings directly; reward model only in training; no train-test overlap treatment found
+smartllamadpo,CE,F,0,1,2,0,Fine-tuned model outputs label and explanation unchecked; states no overlap between evaluation and training data
+sael,CE,F,0,0,0,0,LLM predictions and explanations fused by trained mixture-of-experts; no program check; plain 3:1:1 split
+mos,CE,F,0,0,0,0,"Mixture-of-experts tuned model outputs label and explanation, no check; training and test sources, no dedup across them reported"
+paravul,CE,RF,0,0,1,0,Meta-learner fuses LLM and retrieval outputs; only the query contract itself is excluded from retrieval.
+smartauditflow,CSE,RA,0,1,1,0,"Calibration is LLM re-review with RAG, Slither feeds prompt; separate prompt optimisation set only."
+lisa,CSE,RA,1,1,1,0,Factual check parses code segments and discards wrong findings; vulnerability comments removed from OWASP cases to avoid leakage.
+logicscan,TC,R,1,1,0,1,BSL parser and AST check-count validation trigger repair; final audit is LLM only; cost $0.08 per KLoC.
+evovuln,GTC,A,0,1,1,1,"Rules evolve against labelled samples and LLM corner cases, findings judged by LLM primitives; pretraining leakage discussed as threat"
+heimdallr,TCU,RA,0,1,2,1,"Verifier filters by LLM re-evaluation and embedding dedup, Z3 result only feeds prompt; attacks post June 2025"
+shuttle,GC,A,0,1,2,1,"Findings judged by LLM verdict step; repository-disjoint validation, 2026 contests, anonymised mutation; USD 4.92 per scan."
+gptscan,C,P,1,1,0,1,"GPT-matched functions and variables validated by static confirmation, removing two thirds of false positives; Web3Bugs, DefiHacks"
+trace,GC,P,1,1,1,0,"Completed contract must compile, then Slither CFG rules decide; data leakage mentioned as threat only."
+ckg,T,F,1,1,0,0,LLM writes SPARQL query executed over Slither-derived contract graph; only a 1291/553 train-evaluation split
+pmdetector,CE,P,1,1,1,1,Rule-based SlithIR sanity checker filters LLM high-risk paths; contamination discussed with Pure-CoT baseline
+symgpt,T,P,2,1,1,1,"ERC rules translated to DSL, symbolic execution with solver decides violations; two previously unstudied ERCs tested for generality"
+numscout,C,A,2,0,0,1,LLM roles only prune functions; symbolic execution with SMT then decides defects; random sample of deployed contracts
+propertygpt,G,R,2,1,2,0,"Compiler feedback revises properties, then dedicated prover verifies; test projects separated from knowledge base, CVE and incident sets"
+msg,G,A,2,0,1,0,Move Prover (SMT) counterexamples drive specification repair; data exposure only discussed in threats to validity
+flames,G,F,1,1,2,0,Hardened contract is compiled before return; near-duplicates removed and test invariants segregated from fine-tuning data.
+smartify,GC,RFA,0,0,1,0,Validator is the Auditor LLM re-run; contamination of public benchmark discussed only.
+contracttinker,G,A,0,1,0,0,Second LLM judges patches; compilation check used in evaluation only; no leakage treatment found.
+acfix,GC,A,1,1,1,1,"Patches pass static rules (undefined tokens, infeasible calls, types), then LLM validator; earliest-cutoff models chosen to avoid leakage"
+scpatcher,G,R,1,0,2,0,"Slither verifies both repair stages, failures go to CoT stage; 200 test contracts hash-deduplicated against 5000 KG contracts"
+llm4fuzz,C,P,3,1,0,1,"LLM scores only guide fuzzer scheduling, fuzz execution on forked chain decides; 117 exploited projects; $0.15 per project"
+promfuzz,GC,A,3,1,0,1,LLM-derived invariant checkers inserted and fuzzed to confirm bugs; about $0.15 per project; no leakage treatment.
+llama,G,P,3,0,0,0,"Seeds executed in EVM pre-fuzzing, ranked and filtered; coverage feeds prompts; no contamination treatment."
+smartfuzz,G,A,3,0,1,0,"Agent-made transaction sequences executed in EVM with test oracles, feedback revises; D2 treated as unseen versus D1 examples"
+echofuzz,G,P,3,0,1,0,"LLM call sequences executed by fuzzer, coverage feedback refines them; only freshly scraped, previously unseen contracts mentioned"
+neuroforger,G,P,3,0,0,1,Forge executes PoC and failures return to LLM; total cost below 10 euro; no contamination treatment.
+rex,G,P,3,1,0,1,"Foundry tests must violate class-level invariants, economic loss not required; token use reported; no contamination treatment."
+smartpoc,G,P,4,1,0,1,"PoC run on forked snapshot, accepted only if vulnerability-relevant pre/post state change; FORGE audit findings; no leakage treatment"
+a1,GU,A,4,1,2,1,Forge execution on forked chain with profitability oracle; post-cutoff incidents and masked-contract memorization test
+v2e,GC,P,4,0,1,1,PoC executed; trigger and attacker profit from balance changes required; SmartBugs in training data discussed only.
+evopoc,GC,RA,4,1,2,1,"SMT reachability, profit simulation, then Foundry run; four post-cutoff cases and knowledge graph disjoint from evaluation"
+tracexp,GT,P,4,1,2,1,Foundry run must satisfy fund-flow profit oracle; compared attacks with and without public PoC plus similarity inspection
+blockgpt,C,F,0,1,0,0,"Trace likelihood ranks anomalies, no check; trained and evaluated on same 68M transactions including 124 attacks"
+tracellm,TSE,P,0,1,0,1,"LLM report from anomalous paths plus decompiled code, no check afterwards; 148 SlowMist incidents; average token consumption reported"
+defiscope,C,F,1,1,1,1,LLM price trends are finally checked against predefined attack-pattern rules; argues minimized leakage without a controlled split
+findet,CE,P,0,1,2,1,Single LLM verifier call over evidence graph gives final label; unseen attack type and feature obfuscation tests
+defifusion,C,F,0,1,2,0,"Frozen LLM embeds contract source for trained transformer, no output check; chronological five-fold split of 225 real attacks"
+defiscreener,CE,R,0,1,2,0,"Similarity matching only, LLM report not checked; zero-day targets and forks excluded from pattern library."
+txray,GSEU,A,4,1,2,1,PoC must pass profit or state oracles on fork; 120 incidents after model cutoff; $3.16 plus $1.25 per run.
+simgpt,CE,RA,0,1,0,0,"Critic, Supporter and Judge LLM debate filters false positives; no contamination treatment found"
+smartllmsentry,GT,P,1,0,1,0,Generated detector rules under 80% accuracy on given instances rejected and regenerated; duplicate snippets removed.
+tim,CSEU,A,0,0,0,1,Cognitive Evaluator is an LLM judging evidence validity and relevance; no contamination treatment
+ponzisleuth,CE,P,0,0,1,1,"Taint slices feed prompt, LLM decides; new contracts up to March 2024 test unseen detection, LLM leakage not discussed"
+airaclex,CSE,A,0,1,0,0,"Three chained LLMs, Auditor output unchecked; knowledge cutoffs tabulated but never used or discussed"
+llmbugscanner,C,F,0,1,0,0,"Ensemble voting only; 25% CVE fine-tuning subset and 80% evaluation split, overlap not addressed."
+ssr,T,P,1,1,0,0,"LLM extracts staking variables and functions, dependency graph and predefined rules decide defects; incident and audit-report ground truth"
+natlm,CE,R,0,0,0,0,"Static features and similar defect vectors feed the LLM, which decides; only address dedup when merging datasets"
+partitiongpt,G,P,2,1,0,0,"Compiler, security rule, then Z3 equivalence checker rejects wrong partitions; no contamination treatment."
+conmover,G,RFA,3,0,0,0,"Candidate Move code is compiled and run on test cases, failures return to debug agent; no leakage treatment"
+solvalid,G,P,3,0,0,0,Generated tests executed with Forge or proved with Kontrol to confirm defect; no contamination treatment.
+chaintrix,CS,A,3,1,0,1,Structural Verdict Engine filters all findings; selected ones validated by Halmos and fuzzing; about USD 18 per protocol.
+scalm,CE,R,0,0,0,0,"Multi-layer verification is LLM Step-Back reasoning, no external checker; no contamination treatment"
+uscsa,CSE,P,0,0,0,0,"AST diff and Slither matching precede LLM attribution, no check after it; 3,546 deployed upgradeable contracts"
+libscan,CE,R,1,0,0,0,Random forest merges LLM label with Slither/TF-IDF static label and can change result; no leakage treatment
+decoupled,CE,F,0,1,2,0,Chain-of-Verification aggregator is an LLM; project-aware split and test instances with training code dropped.
+liquilm,CE,F,0,0,2,1,"DCN prefilters, LLM phases cross-verify each other, no external check; contract-level split against leakage; ~2.7k tokens"
+primg,G,P,3,0,1,0,"Tests must compile and pass on original program, else regenerated; held-out contracts only for mutant prioritizer model"
+lasir,GT,P,2,0,0,1,"LLM variables feed taint analysis, LLM function sequences checked by symbolic execution for reachability; 500 sampled deployed contracts"
+tailored,CE,P,0,1,0,0,"AST extraction precedes GPT-4 prompt, answer unchecked; evaluated on professional audit report findings"
+stav,GT,A,2,1,1,1,Symbolic execution with Z3 admits each witness step; memorised public incidents only discussed; $0.021 per package.
+detectllama,C,F,0,0,0,0,"Fine-tuned model labels contracts, no check; tool-labelled ScrawlD training and separate top-contract test, no overlap check reported"
+opdiffer,GT,P,3,1,0,0,"LLM opcode inputs run on nine EVMs, differences decide bugs; three CNVD IDs; no contamination treatment."
+unidetect,TC,FA,0,0,1,0,"RL-tuned agents summarise transactions for graph classifier, no check; random 8:1:1 split plus cross-chain zero-shot test"
+freqcl,C,F,0,0,1,0,"Fine-tuned classifier without check; contracts sorted by date into tasks, train/test split inside each task."
+nftknow,C,P,0,0,0,0,Regex slices feed DeepSeek and its label is final; no ground truth or leakage treatment.
+goatx,CE,R,0,1,0,1,LLM Evaluator confidence scores and self-correction select thoughts; static analysis only supplies slices; no contamination treatment
+mlsol,GT,P,3,0,0,0,"Compile then deploy on local Ganache, errors returned to LLM until deployed; only gas cost reported"
+scrutineer,CU,RA,1,1,1,0,Similarity checker and conflict checker against statically extracted features discard LLM results; leakage only mentioned for baseline choice
+risktagger,TCE,RA,1,1,0,0,"Reflection is LLM, but deterministic gates (value, time, public labels) prune expansion; five real laundering incidents"

@@ -1,0 +1,110 @@
+\begin{longtable}{@{}L{57mm}lccccc@{}}
+\caption{Coding of the 81 systems, ordered by stage and evidence class. \textbf{Roles}: \rG~generator, \rT~translator, \rC~classifier, \rS~synthesizer, \rE~explainer, \rU~tool user. \textbf{Adapt.}: P~prompting, R~retrieval, F~fine-tuning or other training, A~agentic. \textbf{Evid.}: strongest check that can reject the reported output (Table~\ref{tab:evidence}). \textbf{Incid.}: evaluated on real incidents, CVEs, or professional audit findings. \textbf{Contam.}: \full~controlled in the experiment, \half~discussed or partly handled, \none~no treatment found. \textbf{Cost}: monetary or token cost of LLM use reported. $^\dagger$Compiler and security checks act as training rewards only}\label{tab:coding}\\
+\toprule
+System & Roles & Adapt. & Evid. & Incid. & Contam. & Cost\\
+\midrule
+\endfirsthead
+\multicolumn{7}{@{}l}{\small Table~\ref{tab:coding} (continued)}\\
+\toprule
+System & Roles & Adapt. & Evid. & Incid. & Contam. & Cost\\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{7}{l}{\emph{Development (8)}}\\*[1pt]
+CodeBC \citep{codebc} & \rG & F & \ev{0} & \no & \half & \no\\
+SmartCoder-R1 \citep{smartcoder} & \rG\rE & F & \ev{0}$^\dagger$ & \no & \full & \no\\
+FSM-SCG \citep{fsmscg} & \rG\rT & F & \ev{1} & \no & \none & \no\\
+LMST \citep{mlsol} & \rG\rT & P & \ev{1} & \no & \none & \no\\
+PartitionGPT \citep{partitiongpt} & \rG & P & \ev{2} & \yes & \none & \no\\
+ConMover \citep{conmover} & \rG & RFA & \ev{3} & \no & \none & \no\\
+RAR \citep{solbench} & \rG & R & \ev{3} & \no & \half & \yes\\
+SolAgent \citep{solagent} & \rG\rU & FA & \ev{3} & \no & \half & \yes\\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\emph{Auditing (37)}}\\*[1pt]
+AiRacleX \citep{airaclex} & \rT\rC\rE & P & \ev{0} & \yes & \none & \no\\
+Continual LoRA \citep{freqcl} & \rC & F & \ev{0} & \no & \half & \no\\
+Decoupled Reasoning \citep{decoupled} & \rC\rE & F & \ev{0} & \yes & \full & \no\\
+Detect Llama \citep{detectllama} & \rC & F & \ev{0} & \no & \none & \no\\
+EvoVuln \citep{evovuln} & \rG\rC & P & \ev{0} & \yes & \half & \yes\\
+GoAT-X \citep{goatx} & \rC\rE & R & \ev{0} & \yes & \none & \yes\\
+GPTLens \citep{gptlens} & \rG\rC & A & \ev{0} & \yes & \none & \no\\
+Heimdallr \citep{heimdallr} & \rT\rC\rU & RA & \ev{0} & \yes & \full & \yes\\
+HKT-SmartAudit \citep{hkt} & \rC\rE & F & \ev{0} & \yes & \none & \no\\
+iAudit \citep{iaudit} & \rC\rE & FA & \ev{0} & \yes & \none & \no\\
+LiquiLM \citep{liquilm} & \rC\rE & F & \ev{0} & \no & \full & \yes\\
+LISA \citep{lisa} & \rC\rE & RA & \ev{0} & \yes & \half & \no\\
+LLM-SmartAudit \citep{llmsmartaudit} & \rC\rE & A & \ev{0} & \yes & \none & \yes\\
+LLMBugScanner \citep{llmbugscanner} & \rC & F & \ev{0} & \yes & \none & \no\\
+LogicScan \citep{logicscan} & \rT\rC & R & \ev{0} & \yes & \none & \yes\\
+MOS \citep{mos} & \rC\rE & F & \ev{0} & \no & \none & \no\\
+NATLM \citep{natlm} & \rC\rE & R & \ev{0} & \no & \none & \no\\
+NFT Knowledge \citep{nftknow} & \rC & P & \ev{0} & \no & \none & \no\\
+ParaVul \citep{paravul} & \rC\rE & RF & \ev{0} & \no & \half & \no\\
+SAEL \citep{sael} & \rC\rE & F & \ev{0} & \no & \none & \no\\
+SCALM \citep{scalm} & \rC\rE & R & \ev{0} & \yes & \none & \no\\
+Shuttle \citep{shuttle} & \rC & A & \ev{0} & \yes & \full & \yes\\
+SimilarGPT \citep{simgpt} & \rC\rE & R & \ev{0} & \yes & \none & \no\\
+Smart-LLaMA-DPO \citep{smartllamadpo} & \rC\rE & F & \ev{0} & \yes & \half & \no\\
+SmartAuditFlow \citep{smartauditflow} & \rC\rE & RA & \ev{0} & \yes & \none & \yes\\
+Tailored Prompts \citep{tailored} & \rC\rE & P & \ev{0} & \yes & \none & \no\\
+USCSA \citep{uscsa} & \rC\rE & P & \ev{0} & \no & \none & \no\\
+CKG-LLM \citep{ckg} & \rT & F & \ev{1} & \yes & \none & \no\\
+GPTScan \citep{gptscan} & \rC & P & \ev{1} & \yes & \none & \yes\\
+LibScan \citep{libscan} & \rC\rE & R & \ev{1} & \no & \none & \no\\
+PMDetector \citep{pmdetector} & \rC\rE & P & \ev{1} & \yes & \half & \yes\\
+SCRUTINEER \citep{scrutineer} & \rC\rU & RA & \ev{1} & \yes & \half & \no\\
+SmartLLMSentry \citep{smartllmsentry} & \rT & P & \ev{1} & \no & \half & \no\\
+SSR \citep{ssr} & \rT & P & \ev{1} & \yes & \none & \no\\
+Trace \citep{trace} & \rG\rC & P & \ev{1} & \yes & \half & \no\\
+LASiR \citep{lasir} & \rT & P & \ev{2} & \no & \none & \yes\\
+Chaintrix \citep{chaintrix} & \rC & A & \ev{3} & \yes & \none & \yes\\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\emph{Verification (7)}}\\*[1pt]
+FLAMES \citep{flames} & \rG & F & \ev{0} & \yes & \full & \no\\
+MSG \citep{msg} & \rG\rT & A & \ev{2} & \no & \half & \no\\
+NumScout \citep{numscout} & \rC & P & \ev{2} & \no & \none & \yes\\
+PropertyGPT \citep{propertygpt} & \rG\rT & R & \ev{2} & \yes & \half & \no\\
+STAV \citep{stav} & \rG\rT & A & \ev{2} & \yes & \half & \yes\\
+SymGPT \citep{symgpt} & \rT & P & \ev{2} & \yes & \half & \yes\\
+\citet{solvalid} & \rG & P & \ev{3} & \no & \none & \no\\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\emph{Repair (4)}}\\*[1pt]
+ContractTinker \citep{contracttinker} & \rG\rE & P & \ev{0} & \yes & \none & \no\\
+Smartify \citep{smartify} & \rG\rC & RFA & \ev{0} & \no & \half & \no\\
+ACFix \citep{acfix} & \rG\rC & P & \ev{1} & \yes & \half & \yes\\
+SCPatcher \citep{scpatcher} & \rG & R & \ev{1} & \no & \full & \no\\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\emph{Dynamic analysis (8)}}\\*[1pt]
+EchoFuzz \citep{echofuzz} & \rG & P & \ev{3} & \no & \half & \no\\
+LLAMA \citep{llama} & \rG & P & \ev{3} & \no & \none & \no\\
+LLM4Fuzz \citep{llm4fuzz} & \rC & P & \ev{3} & \yes & \none & \yes\\
+Neuroforger \citep{neuroforger} & \rG & P & \ev{3} & \no & \none & \yes\\
+OpDiffer \citep{opdiffer} & \rG & P & \ev{3} & \no & \none & \no\\
+PRIMG \citep{primg} & \rG & P & \ev{3} & \no & \half & \no\\
+PromFuzz \citep{promfuzz} & \rG\rC & P & \ev{3} & \yes & \none & \yes\\
+SmartFuzz \citep{smartfuzz} & \rG & A & \ev{3} & \no & \half & \no\\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\emph{Exploit synthesis (6)}}\\*[1pt]
+ReX \citep{rex} & \rG & P & \ev{3} & \yes & \none & \yes\\
+A1 \citep{a1} & \rG\rU & A & \ev{4} & \yes & \full & \yes\\
+EvoPoC \citep{evopoc} & \rG\rS & RA & \ev{4} & \yes & \full & \yes\\
+SmartPoC \citep{smartpoc} & \rG & P & \ev{4} & \yes & \none & \yes\\
+TracExp \citep{tracexp} & \rG\rT & P & \ev{4} & \yes & \full & \yes\\
+V2E \citep{v2e} & \rG & P & \ev{4} & \no & \half & \yes\\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\emph{Attack and incident analytics (11)}}\\*[1pt]
+BlockGPT \citep{blockgpt} & \rC & F & \ev{0} & \yes & \none & \no\\
+DeFiFusion \citep{defifusion} & \rS & F & \ev{0} & \yes & \full & \no\\
+DeFiScreener \citep{defiscreener} & \rC\rE & R & \ev{0} & \yes & \full & \no\\
+FinDet \citep{findet} & \rT\rC\rE & P & \ev{0} & \yes & \full & \yes\\
+PonziSleuth \citep{ponzisleuth} & \rC\rE & P & \ev{0} & \no & \half & \yes\\
+TIM \citep{tim} & \rC\rS\rE\rU & A & \ev{0} & \no & \none & \yes\\
+TraceLLM \citep{tracellm} & \rS\rE & P & \ev{0} & \yes & \none & \yes\\
+UniDetect \citep{unidetect} & \rS & F & \ev{0} & \no & \half & \no\\
+DeFiScope \citep{defiscope} & \rC & F & \ev{1} & \yes & \half & \yes\\
+RiskTagger \citep{risktagger} & \rC\rS\rE & RA & \ev{1} & \yes & \none & \no\\
+TxRay \citep{txray} & \rS\rE\rU & A & \ev{4} & \yes & \full & \yes\\
+\end{longtable}

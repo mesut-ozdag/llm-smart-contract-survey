@@ -1,0 +1,339 @@
+﻿id,step,decision,stage,title
+668,1 titles,duplicate,,SolEval: Benchmarking Large Language Models for Repository-level Solidity Smart Contract Generation
+889,1 titles,duplicate,,Securing Metaverse Blockchain Infrastructure: LLM-Assisted Vulnerability Detection on Solana and Algorand Smart Contracts
+961,1 titles,duplicate,,HKT-SmartAudit: Distilling Lightweight Models for Smart Contract Auditing
+1086,1 titles,duplicate,,"""CyberTrust AI v2: A Multi-Agent Adversarial Framework for Automated Smart Contract Exploit Synthesis and Economic Invariant Verification"""
+1119,1 titles,duplicate,,Model Context Contracts - MCP-Enabled Framework to Integrate LLMs With Blockchain
+1361,1 titles,duplicate,,Enhancing Reentrancy Vulnerability Detection and Repair with a Hybrid Model Framework
+774,1 titles,secondary,,BLOCKCHAIN AND LARGE LANGUAGE MODELS: A SURVEY OF INTEGRATION APPROACHES AND OPEN CHALLENGES
+854,1 titles,secondary,,"Large Language Models Empowering Blockchain Service Security: A Comprehensive Survey of Status, Challenges, and Opportunities (Invited)"
+862,1 titles,secondary,,"A Review of Source Code Vulnerability Detection Methods Based on Large Language Models: Models, Techniques, and Evaluation"
+908,1 titles,secondary,,From Bytecode to Bugs: A Decade Survey of Smart Contract Reverse Engineering and LLM-Assisted Vulnerability Analysis
+947,1 titles,secondary,,Automated Repair of Smart Contract Vulnerabilities: A Systematic Literature Review
+965,1 titles,secondary,,Artificial Intelligence for Security Analysis of Smart Contracts: A Systematic Review
+1042,1 titles,secondary,,Leveraging Machine Learning Models to Improve Smart Contract Security: A Survey of Vulnerabilities and Detection Methods
+1047,1 titles,secondary,,"A Systematic Survey of Smart Contract Fuzzing: Methods, Techniques, and Architectures for Ethereum and Beyond"
+1056,1 titles,secondary,,How far should we go away from smart contract to smarter contractor? A systematic review
+1074,1 titles,secondary,,"Verifiable AI-Audit: A Comparative Literature Survey of AI-Assisted Smart Contract Security, Explainability, Compliance, and Verifiable Audit Provenance"
+1258,1 titles,secondary,,A Systematic Survey of DeFi Composability: From Code Correctness to Protocol Robustness
+807,1 titles,encoder_only,,Towards Robust Similarity Detection of Smart Contracts with Masked Language Modelling
+811,1 titles,encoder_only,,Enhancing Multi-Label Vulnerability Detection of Smart Contract Using Language Model
+822,1 titles,encoder_only,,Contextual Language Model and Transfer Learning for Reentrancy Vulnerability Detection in Smart Contracts
+848,1 titles,encoder_only,,Enhancing smart contract security: Leveraging pre‐trained language models for advanced vulnerability detection
+855,1 titles,encoder_only,,Vulnsense: efficient vulnerability detection in ethereum smart contracts by multimodal learning with graph neural network and language model
+857,1 titles,encoder_only,,Enhancing BERT-Based Language Model for Multi-label Vulnerability Detection of Smart Contract in Blockchain
+899,1 titles,encoder_only,,Robust Vulnerability Detection in Solidity-Based Ethereum Smart Contracts Using Fine-Tuned Transformer Encoder Models
+912,1 titles,encoder_only,,The fire tries gold: Evaluating pre-trained language models for multi-label vulnerability detection in ethereum smart contracts
+948,1 titles,encoder_only,,PSCVFinder: A Prompt-Tuning Based Framework for Smart Contract Vulnerability Detection
+993,1 titles,encoder_only,,SCOBERT: A Pre-Trained BERT for Smart Contract Vulnerability Detection
+1016,1 titles,encoder_only,,POSTER: Multi-Block Fusion Mechanism for Multi-label Vulnerability Detection in Smart Contracts
+1028,1 titles,encoder_only,,Vulnerability Detection of Ethereum Smart Contract Based on SolBERT-BiGRU-Attention Hybrid Neural Model
+1033,1 titles,encoder_only,,MCLF: Smart Contract Vulnerability Detection Based on Multimodal and Contrastive Learning
+1054,1 titles,encoder_only,,HDFG: Ethereum Smart Contract Honeypot Detection Based on Pre-Training Techniques
+1055,1 titles,encoder_only,,Smart Contract Vulnerability Detection via Mask Consistency With Dynamic Margin Adjustment
+1062,1 titles,encoder_only,,SNFM: Scalable Node Feature Modeling in Smart Contracts for Vulnerability Detection through Graph-based Approaches
+1064,1 titles,encoder_only,,Multi-Label Smart Contract Vulnerability Detection Using Graph Contrastive Learning With Multi-View Fusion
+1065,1 titles,encoder_only,,Small sample smart contract vulnerability detection method based on multi-layer feature fusion
+1066,1 titles,encoder_only,,ANFM: Adaptable Node Representation Modeling in Smart Contracts for Vulnerability Detection Using Graph-Based Approaches
+1070,1 titles,encoder_only,,A Hybrid Semantic and Multi-Attention Mechanism Approach for Detecting Vulnerabilities in Smart Contract Code
+1080,1 titles,encoder_only,,IDENTIFICATION AND LOCALIZATION OF VULNERABILITIES IN SMART CONTRACTS USING ATTENTION VECTORS ANALYSIS IN A BERT-BASED MODEL
+1099,1 titles,encoder_only,,"SC-CCA: A Deep Learning Framework for Smart Contract Vulnerability Detection Based on CNN, BiLSTM, and Self-Attention Mechanism"
+1497,1 titles,encoder_only,,Performance Improvement of RoBERTa Training with Gradient Accumulation for Ethereum Transaction Anomaly Detection
+63,1 titles,off_topic,,Model Context Contracts - MCP-Enabled Framework to Integrate LLMs With Blockchain Smart Contracts
+142,1 titles,off_topic,,PACE: Policy-Attested Contract Execution for Safe AI Agents in Decentralized Finance
+214,1 titles,off_topic,,State Twins: An Off-Chain Substrate for Agentic Reasoning over Decentralized Finance Protocols
+347,1 titles,off_topic,,DeXposure-Claw: An Agentic System for DeFi Risk Supervision
+689,1 titles,off_topic,,Integrating Large Language Models and AI Into Blockchain: A Framework for Intelligent Smart Contracts and Fraud Detection
+690,1 titles,off_topic,,SmartLLM: A New Oracle System for Smart Contracts Calling Large Language Models
+693,1 titles,off_topic,,Leveraging Large Language Models for Scalable Smart Contracts in Blockchain IoT Systems
+712,1 titles,off_topic,,Multi-Agent Large Language Models for Traditional Finance and Decentralized Finance
+732,1 titles,off_topic,,An Large Language Models-Driven Auditable Smart Contract Framework for Trusted Data Sharing in Additive Manufacturing Ecosystems
+733,1 titles,off_topic,,Utilizing Large Language Models for Data Extraction from Construction Contracts: A Pathway to Generating Blockchain-Based Smart Contracts
+765,1 titles,off_topic,,"Hybrid Telecom Fraud Detection with Machine Learning, Large Language Models, and Blockchain"
+783,1 titles,off_topic,,BlockQwen: A Robust LLM Powered by Blockchain and Smart Contracts
+833,1 titles,off_topic,,SmartACT: Smart Contract Compliance Framework for Financial LLMs and Agents
+838,1 titles,off_topic,,LLMs-FuzzCoin: Competitively Fuzzing LLMs via Efficient Utility-Quantification Smart Contracts in Consumer Electronics
+893,1 titles,off_topic,,Retrospective Simulation of LLM-Guided Smart Contract Policies Using Real IoT Energy Data
+921,1 titles,off_topic,,An Approach for Ensuring the Privacy in Smart Contracts
+935,1 titles,off_topic,,HN-TVAudit Supplementary Archive: Authoritative Source-Grounded Claim Certification for Reliable LLM Smart-Contract Auditing
+942,1 titles,off_topic,,Towards Efficient Security Solutions for Resource-constrained Devices: Leveraging Open-Source Small Language Models for Smart Contract Vulnerability Detection
+945,1 titles,off_topic,,"Analysis, search, development, reuse, and visualization of smart contracts"
+953,1 titles,off_topic,,"The role of blockchain-based smart contracts, generative AI, and green organizational memory in enhancing sustainable supply chain management"
+984,1 titles,off_topic,,Smart Contracts as Semantic Signalling for AI Agents on Blockchains
+1006,1 titles,off_topic,,Can Neural Networks Help Smart Contract Testing? An Empirical Study
+1010,1 titles,off_topic,,Designing generative AI chatbots for decentralized finance: deriving insights from DeFAI
+1017,1 titles,off_topic,,"Generative AI and Smart Contract Automation in Credit Risk Assessment: Streamlining Commercial Loan Underwriting, Mitigating Default Exposure, and Enhancing Capital Allocation"
+1018,1 titles,off_topic,,Smart contract generation model based on code annotation and AST-LSTM tuning
+1027,1 titles,off_topic,,Kajian Konseptual AI Agent On-Chain Berbasis LLM untuk Manajemen Aset DeFi
+1040,1 titles,off_topic,,Advancing Blockchain-Oriented Software Engineering: Empirical Investigations and AI-Augmented Tooling for Secure Smart Contract Development
+1050,1 titles,off_topic,,"RMF-GPT — OpenAI GPT-3.5 LLM, Blockchain, NFT, Model Cards and OpenScap Enabled Intelligent RMF Automation System"
+1063,1 titles,off_topic,,Smart contracts and AI agents for secure last-mile pharmaceutical delivery through crowdsourcing
+1073,1 titles,off_topic,,"Agentic Payments Observatory: A Unified Framework for Linking Smart Contracts, Agent Identity, Anomaly Detection and Policy Breaches"
+1079,1 titles,off_topic,,Performance-driven clause prioritization and smart contract synthesis for construction contract governance: A proof-of-concept framework and preliminary evaluation
+1082,1 titles,off_topic,,Towards Secure and Scalable Blockchain Systems: From Game-Theoretic Oracle Networks to AI-driven Smart Contract Repair
+1093,1 titles,off_topic,,Leveraging blockchain and LLMs for patient–clinical trial matching
+1098,1 titles,off_topic,,BLADE: A Self-Instruct Synthetic Benchmark for Evaluating LLMs in the Blockchain Domain
+1100,1 titles,off_topic,,Dharma Kavach: Cryptographic Zero-Trust Guardrails and the Dharma Sentinel Smart Contract for Sovereign Agentic AI Inference at the Edge
+1103,1 titles,off_topic,,Supplementary Material for SM Synthesis with LLMs
+1108,1 titles,off_topic,,Context-aware micro-escrow for agentic systems with language model validation
+1117,1 titles,off_topic,,"Enhancing medical digital twins within metaverse using blockchain, NFTs and LLMs"
+1119,1 titles,off_topic,,Model Context Contracts - MCP-Enabled Framework to Integrate LLMs With Blockchain
+1130,1 titles,off_topic,,Sentiment Extraction in Financial Texts from Decentralized Markets Using RoBERTa Language Model
+1133,1 titles,off_topic,,"Evaluation Dimensions as Structural Primitives: How Decompilation, Agentic Monitoring, and Smart-Contract Verification Independently Converge on Multi-Axis Quality Decomposition"
+1149,1 titles,off_topic,,An AI Multi-Model Approach to DeFi Project Trust Scoring and Security
+1153,1 titles,off_topic,,"FinTrust 2.0: Exploring How Embedded Finance, DeFi, and Generative AI Reshape Consumer Trust and Emotional Resilience"
+1190,1 titles,off_topic,,Composable Finance with Generative AI: Future of Decentralized Asset Management
+1199,1 titles,off_topic,,"Casino Protocol Vol. 17: Resolution-Based Wisdom Evaluation Model (R = S_{\text{sense}} \times S_{\text{altruism}} \times S_{\text{structure}}), Autonomous 1% Tuition Allocation, and Multidimensional Value Evaluation Smart Contract Architecture"
+1298,1 titles,off_topic,,"The Role of ChatGPT in Reducing Storage, Energy, and Scalability Overheads in Blockchain‐Based Healthcare Systems"
+1379,1 titles,off_topic,,"AI Agent–Blockchain Collaboration: A Systematic Survey of Architectures, Coordination Dynamics, and Application Frontiers"
+41,1 titles,include,,SSR: Safeguarding Staking Rewards by Defining and Detecting Logical Defects in DeFi Staking
+58,1 titles,include,,Semantic Interoperability on Blockchain by Generating Smart Contracts Based on Knowledge Graphs
+93,1 titles,include,,USCSA: Evolution-Aware Security Analysis for Proxy-Based Upgradeable Smart Contracts
+95,1 titles,include,,LibScan: Smart Contract Library Misuse Detection with Iterative Feedback and Static Verification
+111,1 titles,include,,PhishingHook: Catching Phishing Ethereum Smart Contracts leveraging EVM Opcodes
+115,1 titles,include,,LiquiLM: Bridging the Semantic Gap in Liquidity Flaw Audit via DCN and LLMs
+117,1 titles,include,,Reentrancy Detection in the Age of LLMs
+119,1 titles,include,,PRIMG : Efficient LLM-driven Test Generation Using Mutant Prioritization
+120,1 titles,include,,"One Signature, Multiple Payments: Demystifying and Detecting Signature Replay Vulnerabilities in Smart Contracts"
+131,1 titles,include,,Benchmarking Zero-Shot Reasoning Approaches for Error Detection in Solidity Smart Contracts
+136,1 titles,include,,STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration
+162,1 titles,include,,OpDiffer: LLM-Assisted Opcode-Level Differential Testing of Ethereum Virtual Machine
+163,1 titles,include,,UniDetect: LLM-Driven Universal Fraud Detection across Heterogeneous Blockchains
+170,1 titles,include,,Intent2Tx: Benchmarking LLMs for Translating Natural Language Intents into Ethereum Transactions
+219,1 titles,include,,Ethereum NFT Smart Contracts: Knowledge-Guided Vulnerability Detection with LLM and Code Slicing
+233,1 titles,include,,GoAT-X: A Graph of Auditing Thoughts for Securing Token Transactions in Cross-Chain Contracts
+297,1 titles,include,,SCRUTINEER: Detecting Logic-Level Usage Violations of Reusable Components in Smart Contracts
+330,1 titles,include,,RISKTAGGER: Evidence-Guided LLM Agent for Post-Incident Forensic Analysis of Money Laundering in Web3
+582,1 titles,include,,ABF-Bench: A Verifiable Benchmark for Agentic Blockchain Forensics
+676,1 titles,include,,A Large Language Models-Powered Framework for Smart Contract Repair
+684,1 titles,include,,GenDetect: Generative Large Language Model Usage in Smart Contract Vulnerability Detection
+697,1 titles,include,,Accurate Identification of Smart Contract Attack Paths Based on Large Language Models
+700,1 titles,include,,Vulnerability detection of smart contracts by integrating large language models and dependency analysis
+706,1 titles,include,,Hybrid Machine Learning and Large Language Model System for Smart Contract Vulnerability Detection
+708,1 titles,include,,DeepDesc: integrating retrieval-augmented generation with large language models for smart contract vulnerability detection
+725,1 titles,include,,A Vulnerability Detection Scheme for Smart Contracts Based on Large Language Models and Deep Learning Techniques
+731,1 titles,include,,Generating Cost Optimized Smart Contracts from Deep Learning Code using Large Language Models
+740,1 titles,include,,SmartGuard: An LLM-enhanced framework for smart contract vulnerability detection
+747,1 titles,include,,Evaluation of Large Language Models for Blockchain Transaction Explanation
+756,1 titles,include,,Agent4Vul: multimodal LLM agents for smart contract vulnerability detection
+781,1 titles,include,,Model-Driven Smart Contract Generation Leveraging ChatGPT
+803,1 titles,include,,SmartAUG: An LLM-powered framework for smart contract vulnerability augmentation
+814,1 titles,include,,LPFGen: Smart Contract Generation with Prompt-Guided and Fine-Tuned LLMs
+816,1 titles,include,,SolOSphere: A Framework for Gas Optimization in Solidity Smart Contracts
+825,1 titles,include,,DeFiLogicShield: Business Security Rule-Guided LLM Smart Contract Audit Framework
+827,1 titles,include,,A multi-agent and explainable semantic-guided smart contract fuzzing with LLMs
+853,1 titles,include,,CodeSpeak: Improving smart contract vulnerability detection via LLM-assisted code analysis
+859,1 titles,include,,Generating formal smart-contract specifications: comparing few-shot learning and fine-tuned LLMs
+864,1 titles,include,,LLM4SCD: A Novel Vulnerability Detection Scheme for Smart Contracts Based on LLM
+886,1 titles,include,,LegiCode: A blockchain-legal LLM framework for real-time compliance in smart contract generation
+903,1 titles,include,,From Patterns to Precision: LLM-Guided Detection of Signature Verification Flaws in Smart Contracts
+910,1 titles,include,,Multi-Agent Auditing for Smart Contracts
+918,1 titles,include,,SolGPT: A GPT-Based Static Vulnerability Detection Model for Enhancing Smart Contract Security
+929,1 titles,include,,SolDataVul-LLaMA Dataset: A LLM-Driven Construction Method and Detection Research of Smart Contract Vulnerability Dataset in Data Trading Scenarios
+930,1 titles,include,,R1-MFSol: a Smart Contract Vulnerability Detection Model Based on LLM and Multi-modal Feature Fusion
+931,1 titles,include,,CollabGene: A Smart Contract Honeypot Detection Method Based on Gene Features and Multi-Role LLMs Collaboration
+949,1 titles,include,,Making Smart Contracts Easier To Understand
+954,1 titles,include,,Automated Vulnerability Detection in Smart Contracts Using AI
+963,1 titles,include,,PoPoC : Benchmark Dataset of PoC Exploits for Smart Contracts
+973,1 titles,include,,AI-Assisted Smart Contract Testing and Validation Frameworks
+975,1 titles,include,,A Learning Framework for Smart Contract Vulnerability and Root Cause Detection
+976,1 titles,include,,"Chat2Code: A Chatbot for Model Specification and Code Generation, The Case of Smart Contracts"
+977,1 titles,include,,AI-Powered Vulnerability Detection and Remediation for Solana Smart Contracts
+978,1 titles,include,,Have We Solved Access Control Vulnerability Detection in Smart Contracts? A Benchmark Study
+981,1 titles,include,,"Characterizing, Detecting, and Correcting Comment Errors in Smart Contract Functions"
+982,1 titles,include,,Dual Knowledge Graph Retrieval-Augmented Smart Contract Vulnerability Detection
+986,1 titles,include,,Three Measurement Hazards in Analyzer-in-the-Loop Repair of Smart Contracts
+987,1 titles,include,,A Unified Framework for Function-Level Vulnerability Detection and Explanation in Smart Contracts
+992,1 titles,include,,ACTaint: Agent-Based Taint Analysis for Access Control Vulnerabilities in Smart Contracts
+995,1 titles,include,,SEMA: Self-Evolving Multi-Agent Auditing for Smart Contracts
+998,1 titles,include,,SKG4SCRepair:Skill Knowledge Graph-Guided Multi-Agent Repair for Smart Contract Vulnerabilities
+1011,1 titles,include,,Evaluating an OpenClaw-Based Workflow for Smart Contract Audit Report Generation
+1020,1 titles,include,,RAWL: Retrieval-Augmented Smart Contract Repair using Weisfeiler-Lehman-Based Retrieval
+1021,1 titles,include,,MRR-VD: Multi-stage Retrieval-Augmented Reasoning for Smart Contract Vulnerability Detection
+1023,1 titles,include,,SCMDetector: Smart Contract Malicious Detection Technique based on GLM and ABLSTM-A
+1024,1 titles,include,,VeriRAG-Agent: A Retrieval-Augmented Agent Framework with Dynamic Tool Calling for Smart Contract Auditing
+1031,1 titles,include,,RiskScope: Pre-audit Triage for Incentive and Control Risks in Smart Contracts
+1046,1 titles,include,,Cross-Referencing Whitepaper Claims and Smart Contract Code for Automated ICO Auditing
+1068,1 titles,include,,Activation Steering for Smart Contract Vulnerability Detection: A Calibration Mechanism Bounded by Pre-Training Knowledge
+1071,1 titles,include,,GLM-Rf: Malicious smart contract static detection scheme based on GLM and Random forest
+1078,1 titles,include,,ExploitGen: automated smart contract vulnerability verification via taxonomy specialized multi-agent detection and proof-of-concept exploit generation
+1081,1 titles,include,,Empowering Symbolic Execution: Enhancing Smart Contract Verification through AI-based Formal Translation
+1090,1 titles,include,,SENTIENT AUDIT: An AI-Driven Multi-Pass Security Analysis Platform for Smart Contract Vulnerability Detection and NFT Certification
+1139,1 titles,include,,CrossGuard: Runtime‐Adaptive LLM Fuzzing for Cross‐Contract Vulnerabilities Detection
+1140,1 titles,include,,RugKeeper: A Multi-Agent LLM Framework for Rug Pull Token Detection
+1159,1 titles,include,,Verifying Event Completeness and Consistency in Token Contracts via Static Analysis and LLMs
+1162,1 titles,include,,OctopusGuard: K-Line Enhanced Token Scam Detector Powered by Multimodal LLMs
+1164,1 titles,include,,Using LLMs to Accelerate the Development of Blockchain-Based Solutions: A Case Study on Controlled Medication Management
+1179,1 titles,include,,GasZero: A Neuro-Symbolic Approach to Solidity Gas Optimization
+1187,1 titles,include,,When LLM Meets Simplicial Complex: A Novel Graph Prompt Learning on Ethereum Transaction Networks
+1214,1 titles,include,,"The Path Tells, the Context Decides: LLM-Guided Rug Pull Detection via Permission-to-Asset Paths"
+1359,1 titles,include,,HMF: Enhancing reentrancy vulnerability detection and repair with a hybrid model framework
+1481,1 titles,include,,Trace-Driven Automated PoC Synthesis for On-Chain Attacks
+1531,1 titles,include,,VibeDApps: Autonomous Agentic AI Development of Decentralized Applications
+92,1 titles,check_abstract,,An empirical analysis of vulnerability detection tools for solidity smart contracts
+177,1 titles,check_abstract,,Tracing the Shadows: Automatic Tracking and Analysis of Crypto Money Laundering via Transaction Semantic Analysis
+235,1 titles,check_abstract,,Understanding Verification Vulnerabilities in Cross-chain Bridges: An Empirical Study
+361,1 titles,check_abstract,,Exploring Code Analysis: Zero-Shot Insights on Syntax and Semantics with LLMs
+958,1 titles,check_abstract,,Skyeye: Detecting Imminent Attacks via Analyzing Adversarial Smart Contracts
+1001,1 titles,check_abstract,,Digital Human-Assisted Smart Contract Vulnerability Detection Under Limited Sample Constraints
+1030,1 titles,check_abstract,,MFVD: A Multimodal Feature-Based Vulnerability Detection Framework for Smart Contracts
+1036,1 titles,check_abstract,,Characterizing and leveraging smart contract attack knowledge for automated security analysis
+1045,1 titles,check_abstract,,Research on the Knowledge Graph Adaptive Immune Pruning Method for Targeted Audit of Smart Contracts
+1061,1 titles,check_abstract,,A Smart Contract Generation Method Based on Blockchain Patterns and Model-driven Multi-party Service Agreements
+1072,1 titles,check_abstract,,A Multidimensional Interference Sample Generation Framework for Robustness Evaluation of Reentrancy Vulnerability Detection in Smart Contracts
+1096,1 titles,check_abstract,,Dynamic Role-Based Access Control Scenarios for Smart Contracts: Graph Rewriting for Testing Domain-specific Models.
+1104,1 titles,check_abstract,,"SliceGPT – OpenAI GPT-3.5 LLM, Blockchain and Non-Fungible Token Enabled Intelligent 5G/6G Network Slice Broker and Marketplace"
+1304,1 titles,check_abstract,,DOMINO: Tracing Cross-Service Security Impact Propagation in Composable DeFi Ecosystems
+1311,1 titles,check_abstract,,SPSYN: Synthesizing DeFi Price-Manipulation Exploits via Semantic Recovery and State-Guided Search
+1350,1 titles,check_abstract,,TS-HGN: Real-Time Ethereum Phishing Detection via Temporal-Semantic Heterogeneous Graph Networks
+1495,1 titles,check_abstract,,Securing Blockchain Applications by Transaction Analysis
+177,2 abstracts,include,,Tracing the Shadows: Automatic Tracking and Analysis of Crypto Money Laundering via Transaction Semantic Analysis
+958,2 abstracts,include,,Skyeye: Detecting Imminent Attacks via Analyzing Adversarial Smart Contracts
+1311,2 abstracts,include,,SPSYN: Synthesizing DeFi Price-Manipulation Exploits via Semantic Recovery and State-Guided Search
+1304,2 abstracts,include,,DOMINO: Tracing Cross-Service Security Impact Propagation in Composable DeFi Ecosystems
+1072,2 abstracts,include,,A Multidimensional Interference Sample Generation Framework for Robustness Evaluation of Reentrancy Vulnerability Detection in Smart Contracts
+1096,2 abstracts,include,,Dynamic Role-Based Access Control Scenarios for Smart Contracts: Graph Rewriting for Testing Domain-specific Models.
+235,2 abstracts,include,,Understanding Verification Vulnerabilities in Cross-chain Bridges: An Empirical Study
+92,2 abstracts,off_topic,,An empirical analysis of vulnerability detection tools for solidity smart contracts
+361,2 abstracts,off_topic,,Exploring Code Analysis: Zero-Shot Insights on Syntax and Semantics with LLMs
+1001,2 abstracts,off_topic,,Digital Human-Assisted Smart Contract Vulnerability Detection Under Limited Sample Constraints
+1030,2 abstracts,off_topic,,MFVD: A Multimodal Feature-Based Vulnerability Detection Framework for Smart Contracts
+1045,2 abstracts,off_topic,,Research on the Knowledge Graph Adaptive Immune Pruning Method for Targeted Audit of Smart Contracts
+1104,2 abstracts,off_topic,,"SliceGPT – OpenAI GPT-3.5 LLM, Blockchain and Non-Fungible Token Enabled Intelligent 5G/6G Network Slice Broker and Marketplace"
+1350,2 abstracts,off_topic,,TS-HGN: Real-Time Ethereum Phishing Detection via Temporal-Semantic Heterogeneous Graph Networks
+1495,2 abstracts,off_topic,,Securing Blockchain Applications by Transaction Analysis
+15,3 corrections,secondary,,Blockchain Data Analysis in the Era of Large-Language Models
+88,3 corrections,secondary,,Large Language Models for Blockchain Security: A Systematic Literature Review
+684,3 corrections,duplicate,,GenDetect: Generative Large Language Model Usage in Smart Contract Vulnerability Detection
+764,3 corrections,duplicate,,Advanced Smart Contract Vulnerability Detection via LLM-Powered Multi-Agent Systems
+1481,3 corrections,duplicate,,Trace-Driven Automated PoC Synthesis for On-Chain Attacks
+1578,3 corrections,duplicate,,Um Framework Unificado para Auditoria de Contratos Inteligentes com Análise Multicamada
+747,3 corrections,deposit,,Evaluation of Large Language Models for Blockchain Transaction Explanation
+10,3 corrections,secondary,,Generative Large Language Model usage in Smart Contract Vulnerability Detection
+56,3 corrections,encoder_only,,Detecting Malicious Intents in Smart Contracts with Pre-trained Programming Language Models
+779,4 second look,include,Auditing,BlockBench: Contamination-Controlled Evaluation of Large Language Models for Code Analysis
+224,4 second look,include,Auditing,Hyperion: Unveiling DApp Inconsistencies using LLM and Dataflow-Guided Symbolic Execution
+960,4 second look,include,Auditing,Business Compliance Detection of Smart Contracts in Electricity and Carbon Trading Scenarios
+1001,4 second look,include,Auditing,Digital Human-Assisted Smart Contract Vulnerability Detection Under Limited Sample Constraints
+1045,4 second look,include,Auditing,Research on the Knowledge Graph Adaptive Immune Pruning Method for Targeted Audit of Smart Contracts
+1049,4 second look,include,Auditing,SOLAUDIT: A Smart Contract Auditing Framework Based on Multi-Source Evidence Fusion
+1217,4 second look,include,Auditing,Reducing Hallucinated False Positives in LLM-Based Vulnerability Detection via Multi-Signal Focused Verification
+1284,4 second look,include,Auditing,Análise Comparativa do Desempenho de LLMs e Ferramentas de Segurança na Detecção de Vulnerabilidades em Contratos Inteligentes
+1300,4 second look,include,Auditing,OrchestralSec: Um Framework Híbrido e Explicável para Segurança de Contratos Inteligentes Solidity
+1109,4 second look,include,Development,Towards an LLM-Based Auto-Corrector Agent for Symboleo Specifications
+693,4 second look,include,Development,Leveraging Large Language Models for Scalable Smart Contracts in Blockchain IoT Systems
+1212,4 second look,include,Attack and incident analytics,"Explain First, Trust Later: LLM-Augmented Explanations for Graph-Based Crypto Anomaly Detection"
+1459,4 second look,include,Attack and incident analytics,Multi-Source Data Integration for Enhanced Scam Token Detection in Solana Blockchain
+200,4 second look,include,Dynamic analysis,IntentFuzz: A Protocol-Aware Fuzzer for Automated Invariant Violation Detection in Intent-Based Cross-Chain Bridges
+688,5 second round,secondary,,Systematic analysis of large language models for automating document-to-smart contract transformation
+702,5 second round,include,Auditing,Advanced Large Language Models Prompting Strategies for Reentrancy Classification and Explanation in Smart Contracts
+754,5 second round,include,Auditing,FuseX: Cross-Contract Vulnerability Detection with Large Language Models
+771,5 second round,include,Verification,Extracting Formal Smart-Contract Specifications from Natural Language with LLMs
+772,5 second round,include,Verification,SE4SC-LLM: an LLM-Augmented symbolic execution framework for smart contracts
+789,5 second round,off_topic,,A Comparative Analysis of Blockchain and Large Language Models in Enhancing Telehealth Data Security
+815,5 second round,include,Auditing,Automatic Inspection of Static Application Security Testing (SAST) Reports via Large Language Model Reasoning
+847,5 second round,off_topic,,Transparent Consent Tracking in Child-Oriented LLM Applications via Smart Contracts
+858,5 second round,include,Verification,A Large Language Model Agent-Assisted Method for Generating Formally Verifiable Code and Its Applications in Blockchain
+944,5 second round,include,Verification,SmartGuard: Verifying Safety and Compliance of Ethereum Smart Contracts
+950,5 second round,encoder_only,,SolBERT: Advancing solidity smart contract similarity analysis via self-supervised pre-training and contrastive fine-tuning
+951,5 second round,include,Verification,Towards an Automated Verification Approach for ERC-Based Smart Contracts
+996,5 second round,secondary,,"Ethereum smart contract security: Vulnerabilities, analysis techniques, challenges and research directions"
+1000,5 second round,include,Auditing,Bridging the Gap of Quantitative and Qualitative Assessment of Smart Contract Vulnerability Detection Models
+1002,5 second round,include,Dynamic analysis,MPSC: A metamorphic testing approach based on mutable parameters for smart contracts
+1003,5 second round,include,Development,MAGen: Multi-agent smart contract generation with automated testing and verification
+1019,5 second round,include,Auditing,SAGE-Prompt: An effective semantic-aware graph enhanced prompting technique for smart contract vulnerability detection
+1022,5 second round,secondary,,Smart Contract Vulnerabilities in Ethereum: A Systematic Literature Review and Analytical Synthesis
+1029,5 second round,encoder_only,,Hierarchical graph transformer with adaptive community integration for smart contract vulnerability detection
+1034,5 second round,encoder_only,,Towards Safer Smart Contracts: A Transformer-Based Approach to Multiclass Vulnerability Detection
+1052,5 second round,encoder_only,,HOGAT: Higher-Order Graph Attention Networks for Vulnerability Detection in Smart Contracts
+1057,5 second round,include,Development,Context-aware smart contract comment generation using information retrieval and scenario-driven chain-of-thought
+1067,5 second round,include,Attack and incident analytics,HyperSeq-LLM: Evolving hypergraph sequence learning with LLMs for phishing scam detection on Ethereum
+1087,5 second round,encoder_only,,Multi-label Detection Method for Smart Contract Vulnerabilities Based on Expert Knowledge and Pre-training Technology
+1091,5 second round,encoder_only,,Smart contract vulnerability detection: utilizing finite element interpolated neural networks for enhanced security in blockchain applications
+1118,5 second round,off_topic,,Blockchain as a trust machine: From disillusionment to enlightenment in the era of generative AI
+1121,5 second round,encoder_only,,Revisit and distill: knowledge distillation for cybersecurity language models
+1125,5 second round,include,Dynamic analysis,Fuzzing the Solidity Compiler Solc with Fuzz4All
+1134,5 second round,off_topic,,"LLM and blockchain-empowered vibe manufacturing: Framework, operation and incentive design"
+1144,5 second round,include,Attack and incident analytics,Zero-Shot Detection of Bytecode-Level Ponzi Contract Using LLM
+1151,5 second round,include,,GasGuard: An LLM-Based Automated Gas Vulnerability Detection and Mitigation System
+1152,5 second round,include,Attack and incident analytics,BlockLens: Detecting Malicious Transactions in Ethereum Using LLM Techniques
+1195,5 second round,secondary,,"LLM-Driven Multi-agent Systems for Web3: A Latency-Aware Taxonomy, System Comparison, and Research Agenda"
+1226,5 second round,off_topic,,Chapter 2 Generative AI for Business and Economic Transformation: A Comprehensive Review
+1236,5 second round,off_topic,,ChatGPT in Finance and Banking
+1364,5 second round,include,Attack and incident analytics,ETHDec: An Opcode-Level Analysis Approach Through Parameter-Efficient Fine-Tuning
+1381,5 second round,off_topic,,Beyond Connectivity: Architecting Decentralised Trust for the Emerging Internet of Agents (IoA)
+1387,5 second round,off_topic,,SADOG: Secure Agent Discovery and Orchestration via DID-Based Endorsement and Blockchain Interaction Graphs
+1404,5 second round,off_topic,,Data Annotation Crowdsourcing Matching Optimization Method in Blockchain Environment: Based on Deep Reinforcement Learning
+1423,5 second round,off_topic,,Decentralized Blockchain System for Ethical and Responsible AI in Generative Systems
+1424,5 second round,off_topic,,A Trusted Evaluation System for Carbon Efficiency of Computing Based on Blockchain Technology
+1431,5 second round,include,Auditing,SSIB: A Security-Centric Benchmark and Multi-agent Framework for Detecting Stablecoin-Specific Vulnerabilities
+1436,5 second round,include,Attack and incident analytics,From detection to explanation: Understanding and interpreting anomalous code-based transactions on blockchains
+1454,5 second round,off_topic,,AI-Powered Real-Time Claim Denial Blocker with Blockchain Audit
+1475,5 second round,encoder_only,,A vulnerability detection framework by focusing on critical execution paths
+1552,5 second round,off_topic,,A Multi-stakeholder Framework for Traceable and Auditable High-Risk AI Systems Under the EU AI Act
+1803,5 second round,include,Development,Light and shadows of smart contract development with LLMs
+1804,5 second round,off_topic,,"Optimizing Blockchain Platform Selection: A Decision-Making Approach Using LLMs, Type-2 Neutrosophic Numbers, CRITIC, and MAIRCA"
+1805,5 second round,off_topic,,"AI Agents in Payments: Applications, Risks and Regulations"
+1806,5 second round,secondary,,Survey on Vulnerability Detection Techniques for Smart Contract and DeFi Protocol; [智能合约与 DeFi 协议漏洞检测技术综述]
+1807,5 second round,off_topic,,"Intelligent Sports Medicine Analytics: AI, Explainable Learning, and Blockchain for Secure and Predictive Athlete Care"
+1808,5 second round,off_topic,,Algorithmic prophecy And the mArket of fAith: A cAse study of the “truth terminAl” And the economics of An ArtificiAl religion; [Profecía algorítmica y mercado de la fe: un estudio de caso sobre “truth terminal” y la economía de una religión artificial]
+1809,5 second round,off_topic,,Cybercrime as a Service: Mapping future threats through a policy Delphi Study
+1810,5 second round,include,Dynamic analysis,Alchemist: LLM-Driven Test Generation using Solidity Mutants and the Scientific Method
+1811,5 second round,off_topic,,Can large language models (LLMs) detect errors in clinical trials?; [Können Large Language Models (LLM) die Fehler in einer klinischen Studie aufdecken?]
+1812,5 second round,off_topic,,Topic Mining and Evolution Analysis of Blockchain Open-Source Projects Integrating Large Language Model; [融合大语言模型的区块链开源项目 主题挖掘与演化分析]
+1813,5 second round,off_topic,,AI-enhanced reputation framework for avatars: combining GPT-3.5 and blockchain voting
+1814,5 second round,secondary,,Review of Smart Contract Vulnerability Detection Research for Multiple Languages; [面向多种语言的智能合约漏洞检测研究综述]
+1815,5 second round,off_topic,,"Data-Driven Sports Medicine and Athlete Care: AI, Blockchain, and Explainable Deep Learning for Secure Performance Analytics and Anti-Doping Applications"
+1816,5 second round,secondary,,"Integrating blockchain with large language models: A comprehensive systematic investigation of security, optimization and interoperability"
+1818,5 second round,include,Auditing,Multimodal Smart Contract Vulnerability Detection Enhanced by Large Language Model Semantics; [基于大语言模型语义增强的多模态智能合约漏洞检测方法研究]
+1819,5 second round,off_topic,,"Artificial Intelligence and Blockchain in Sports Medicine: Data-Driven, Secure, and Explainable Approaches for Performance, Injury Prevention, and Ethical Compliance"
+1820,5 second round,off_topic,,Identification and Migration of Silent Security Patches in Blockchain Systems via Information Fusion; [基于信息融合的区块链系统隐匿安全补丁识别及迁移技术]
+1821,5 second round,off_topic,,CompuDEX: blockchain-based large model fine-tuning compute-power sharing platform; [CompuDEX： 基 于 区 块 链 的 大 模 型 微 调 算 力 共 享 平 台]
+1822,5 second round,include,Auditing,EVuLLM: Ethereum Smart Contract Vulnerability Detection Using Large Language Models
+1823,5 second round,include,Auditing,Automated Judging of LLM-based Smart Contract Security Auditors
+1824,5 second round,include,Auditing,ContractLLM: Managing Smart Contract Vulnerability with LLM Causal Reasoning
+1826,5 second round,off_topic,,Getting BART to Ride the Idiomatic Train: Learning to Represent Idiomatic Expressions
+1827,5 second round,secondary,,Are Autonomous Agents the Inevitable Future of Decentralized Finance? A Review and Forward Outlook
+1828,5 second round,secondary,,Smart legal contract and its research progress; [智能法律合约及其研究进展]
+1829,5 second round,off_topic,,"Emerging Secure Networks, Blockchains and Smart Contract Technologies"
+1830,5 second round,off_topic,,A Fair and Trustworthy Remuneration Framework for AI Model Training Using DLT
+1831,5 second round,encoder_only,,Zero-Shot Program Representation Learning
+1832,5 second round,encoder_only,,Detecting DeFi Fraud With a Graph-Transformer Language Model
+1834,5 second round,include,Auditing,DeFiAligner: Leveraging Symbolic Analysis and Large Language Models for Inconsistency Detection in Decentralized Finance
+1836,5 second round,include,Auditing,Smart Contract Vulnerability Detection with Feature-Enhancement and Self-supervised Training
+1851,5 second round,encoder_only,,Explainable Machine Learning with Rule-Based Recommendation System for Smart Contract Reentrancy Vulnerability Detection
+1864,5 second round,off_topic,,Fine-Tuning Large-Language-Models using Federated Learning & Blockchain
+1936,5 second round,include,Attack and incident analytics,LLM-TAD: Interpretable Ethereum Fraud Detection Based on Large Language Models
+1939,5 second round,off_topic,,Research on the Method of Factual Hallucination Relief Based on blockchain Large Language Model
+1943,5 second round,encoder_only,,Smart Contract Security - A Comprehensive Evaluation of Deep Learning based Mechanisms for Smart Contract Vulnerability Detection
+1945,5 second round,encoder_only,,Comparative Analysis of Smart Contract Vulnerability Detection: Traditional RegEx vs DL Codebert Model
+1959,5 second round,encoder_only,,Enhancing Smart Contract Vulnerability Detection with Hybrid Pre-Trained Models on Source Code and Byte Code
+1971,5 second round,encoder_only,,A High-Performance Smart Contract Vulnerability Detection Scheme Based on BERT
+1974,5 second round,encoder_only,,"Ethereum Smart Contract Security: ""Deep Learning Approaches for Vulnerability Detection"""
+1996,5 second round,encoder_only,,Smart Contract Cloning Identification Using BERT Model Based Representation Learning
+2002,5 second round,encoder_only,,The smart contract vulnerability detection based on pre-trained model feature fusion
+2010,5 second round,encoder_only,,GraBit: A Sequential Model-Based Framework for Smart Contract Vulnerability Detection
+2013,5 second round,encoder_only,,A Vulnerability-Type Correlation-Aware Smart Contract Multivulnerability Detection Model
+2014,5 second round,include,Attack and incident analytics,MF2LLM: A Multiview Multimodal Fusion Framework With Large Language Models for Ponzi Scheme Detection on Ethereum
+2019,5 second round,include,Attack and incident analytics,Leveraging LLMs for Front-Running Attack Detection in Ethereum
+2031,5 second round,include,Auditing,A Multi - Agent Framework for Auditing Smart Contracts
+2048,5 second round,include,Repair,"From Findings to Reports: Multi-Agent Smart Contract Repair-as-a-Service with Tool Fusion, Deduplication, and Second-Pass Validation"
+2061,5 second round,include,Attack and incident analytics,ELSA: Efficient Lightweight Graph Modeling With LLM-Enhanced Supervision for Ethereum Attack Transaction Detection
+2071,5 second round,off_topic,,Private Blockchain-Based Edge IoT Platform for Secure Large Language Model Services
+2075,5 second round,encoder_only,,BERT4ETH: A Pre-trained Transformer for Ethereum Fraud Detection
+2096,5 second round,encoder_only,,ZipZap: Efficient Training of Language Models for Large-Scale Fraud Detection on Blockchain
+2176,5 second round,off_topic,,Blockchain for Large Language Model Security and Safety: A Holistic Survey
+2184,5 second round,encoder_only,,A Comparative Analysis of Hybrid Deep Learning Models for Reentrancy Vulnerability Detection in Ethereum Smart Contracts
+2204,5 second round,encoder_only,,CCIHunter: Enhancing Smart Contract Code–Comment Inconsistencies Detection via Two-Stage Pre-Training
+2228,5 second round,encoder_only,,Breaking the Isolation: Coordinated Multi-agent Fuzzing for Smart Contracts with Multi-dimensional Objective Learning
+942,6 recheck,include,Auditing,Towards Efficient Security Solutions for Resource-constrained Devices: Leveraging Open-Source Small Language Models for Smart Contract Vulnerability Detection
+909,6 recheck,include,Development,Autonomous smart contract deployment through generative AI and Blockchain in smart urban mobility
+1149,6 recheck,include,Attack and incident analytics,An AI Multi-Model Approach to DeFi Project Trust Scoring and Security
+1018,6 recheck,include,Development,Smart contract generation model based on code annotation and AST-LSTM tuning
+778,6 recheck,include,Auditing,Large language models for vulnerability detection: a multi-use case comparative study
+769,6 recheck,include,Development,Vulnerability Assessment of LLM-Generated Smart Contracts in Ethereum
+788,6 recheck,include,Auditing,Finding Vulnerabilities in Solidity Smart Contracts with In-Context Learning
+1171,6 recheck,include,Development,Reasoned or Rapid code? Unveiling the strengths and limits of DeepSeek for Solidity development
+1004,6 recheck,include,Auditing,BreachT5: Ensembling CodeT5+ Models for Multi-Label Vulnerability Detection in Smart Contracts
+1146,6 recheck,secondary,,Generative AI and financial crimes: a quantitative systematic literature review
+763,6 recheck,duplicate,,SolMover: Feasibility of Using LLMs for Translating Smart Contracts
